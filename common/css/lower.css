@@ -1,0 +1,421 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*文字装飾*/
+#wrapper .txt_type01 {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: #009fe8;
+  color: #fff;
+}
+#wrapper .txt_type02 {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: #424242;
+  color: #fff;
+}
+#wrapper .txt_type03 {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: #95b74a;
+  color: #fff;
+}
+#wrapper .txt_type04 {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: #f8b62b;
+  color: #fff;
+}
+#wrapper .txt_type05 {
+  font-size: 14px;
+  font-weight: normal;
+}
+#wrapper .txt_type06 {
+  color: #f8b62b;
+}
+#wrapper .txt_type07 {
+  color: #95b74a;
+}
+#wrapper .txt_type08 {
+  font-weight: bold;
+}
+#wrapper .txt_type09 {
+  font-weight: bold;
+  background: linear-gradient(transparent 50%, #fff799 50%);
+}
+
+/*タイトル*/
+#wrapper .ttl_type01 {
+  padding: 13px 3% 13px 50px;
+  background: url(../img/ttl_type01_bg01.png) rgba(250, 223, 196, 0.3) no-repeat
+    left 10px center/25px;
+  box-shadow: 0px 0px 5px 0px rgba(244, 234, 223, 1) inset;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#wrapper .ttl_type02 {
+  background: url(../img/ttl_type02_bg02.png) repeat-x left center/3px;
+  text-align: left;
+}
+#wrapper .ttl_type02 > span {
+  display: inline-block;
+  padding: 8px 3% 8px 70px;
+  background: url(../img/ttl_type02_bg01.png) no-repeat left 0 center/53px,
+    url(../img/bg01.gif) repeat left top;
+}
+
+#wrapper .ttl_type03 {
+  color: #95b74a;
+  font-weight: bold;
+  font-size: 16px;
+  text-align: left;
+}
+
+#wrapper .ttl_type04 {
+  color: #f8b62b;
+  font-weight: bold;
+  font-size: 16px;
+  text-align: left;
+}
+
+#wrapper .ttl_type05 {
+  padding: 8px 3%;
+  background-color: #fff;
+  border-radius: 3px;
+}
+
+#wrapper .ttl_type06 {
+  padding: 8px 3%;
+  background-color: #f8b62b;
+  border-radius: 3px;
+  color: #fff;
+}
+
+#wrapper .ttl_type07 {
+  padding: 8px 3%;
+  background-color: #95b74a;
+  border-radius: 3px;
+  color: #fff;
+}
+
+#wrapper .ttl_type08 {
+  padding: 8px 3%;
+  background-color: #bf83d0;
+  border-radius: 3px;
+  color: #fff;
+}
+
+#wrapper .ttl_type09 {
+  padding: 8px 3%;
+  background-color: #72c4e6;
+  border-radius: 3px;
+  color: #fff;
+}
+
+#wrapper .ttl_type10 {
+  padding: 8px 3%;
+  background-color: #79d7b3;
+  border-radius: 3px;
+  color: #fff;
+}
+
+/*リスト*/
+#wrapper .list_type01 li {
+  position: relative;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  text-align: left;
+}
+#wrapper .list_type01 li:last-child {
+  margin-bottom: 0;
+}
+#wrapper .list_type01 li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background-color: #4c4948;
+  border-radius: 50%;
+}
+
+#wrapper .list_type02 li {
+  display: inline-block;
+  margin-right: 3%;
+  margin-bottom: 20px;
+}
+
+#wrapper .list_type03 li {
+  position: relative;
+  margin-bottom: 30px;
+  padding: 12px 3% 4px;
+  background-color: #fff;
+  border: 1px solid #ededed;
+  border-radius: 3px;
+  text-align: left;
+}
+#wrapper .list_type03 li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  width: 18px;
+  height: 21px;
+  margin: 0 auto;
+  background: url(../img/arrow_bg02.gif) no-repeat left top/18px;
+}
+#wrapper .list_type03 li:last-child {
+  margin-bottom: 0;
+}
+#wrapper .list_type03 li:last-child:after {
+  content: none;
+}
+#wrapper .list_type03 li > span {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  padding: 2px 3%;
+  border-radius: 10px;
+  background-color: #95b74a;
+  color: #fff;
+}
+
+#wrapper .list_type04 li {
+  position: relative;
+  margin-bottom: 30px;
+  padding: 12px 3% 4px;
+  background-color: #fff;
+  border: 1px solid #ededed;
+  border-radius: 3px;
+  text-align: left;
+}
+#wrapper .list_type04 li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  width: 18px;
+  height: 21px;
+  margin: 0 auto;
+  background: url(../img/arrow_bg01.gif) no-repeat left top/18px;
+}
+#wrapper .list_type04 li:last-child {
+  margin-bottom: 0;
+}
+#wrapper .list_type04 li:last-child:after {
+  content: none;
+}
+#wrapper .list_type04 li > span {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  padding: 2px 3%;
+  border-radius: 10px;
+  background-color: #f8b62b;
+  color: #fff;
+}
+
+#wrapper .list_type05 li {
+  margin-bottom: 10px;
+  padding-left: 40px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f5ede6;
+  text-indent: -15px;
+  font-size: 20px;
+  text-align: left;
+}
+#wrapper .list_type05 li:last-child {
+  margin-bottom: 0;
+}
+#wrapper .list_type05 li > span {
+  display: inline-block;
+  margin-right: 15px;
+  color: #95b74a;
+  font-size: 24px;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+#wrapper .list_type07 li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  text-align: left;
+}
+#wrapper .list_type07 li:last-child {
+  margin-bottom: 0;
+}
+#wrapper .list_type07 li.bg01 {
+  background: url(../img/bg_circle01.png) no-repeat left top;
+}
+#wrapper .list_type07 li.bg02 {
+  background: url(../img/bg_triangle01.png) no-repeat left top;
+}
+#wrapper .list_type07 li.bg03 {
+  background: url(../img/bg_cross01.png) no-repeat left top;
+}
+
+/*ボックス*/
+#wrapper .box_type01 {
+  padding: 25px 3%;
+  background-color: rgba(237, 226, 204, 0.3);
+  border: 1px solid #ede2cc;
+  border-radius: 10px;
+}
+
+#wrapper .box_type02 {
+  padding: 25px 3%;
+  background: url(../img/bg06.png) repeat left top/4px;
+  border: 4px solid #fdecc8;
+  border-radius: 10px;
+}
+
+#wrapper .box_type03 {
+  padding: 25px 3%;
+  background-color: #fff;
+  border: 1px solid #ededed;
+  border-radius: 10px;
+}
+
+#wrapper .box_type04 {
+  padding: 25px 3%;
+  background: url(../img/bg06.png) repeat left top/4px;
+  border: 4px solid #e8dded;
+  border-radius: 10px;
+}
+
+#wrapper .box_type05 {
+  padding: 25px 3%;
+  background-color: rgba(149, 183, 74, 0.2);
+  border-radius: 10px;
+}
+
+#wrapper .box_type06 {
+  padding: 25px 3%;
+  background-color: rgba(255, 241, 183, 0.6);
+  border-radius: 10px;
+}
+
+#wrapper .box_type07 {
+  position: relative;
+  margin-bottom: 30px;
+  padding: 25px 3%;
+  background-color: #fff;
+  border: 1px solid #ededed;
+  border-radius: 3px;
+}
+#wrapper .box_type07::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  width: 18px;
+  height: 21px;
+  margin: 0 auto;
+  background: url(../img/arrow_bg02.gif) no-repeat left top/18px;
+}
+#wrapper .box_type07:last-child {
+  margin-bottom: 0;
+}
+#wrapper .box_type07:last-child:after {
+  content: none;
+}
+#wrapper .box_type07 span {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  padding: 2px 3%;
+  border-radius: 10px;
+  background-color: #95b74a;
+  color: #fff;
+}
+
+/*--------------------------------
+下層ページタイトル
+--------------------------------*/
+#wrapper .page_ttl > .inner {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/*--------------------------------
+パンくず
+--------------------------------*/
+#wrapper .breadcrumb {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+#wrapper .breadcrumb > .inner {
+  width: 100%;
+  margin: 0 auto;
+}
+#wrapper .breadcrumb ul {
+  text-align: left;
+}
+#wrapper .breadcrumb li {
+  display: inline;
+}
+#wrapper .breadcrumb li + li::before {
+  content: "｜";
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl > .inner {
+    max-width: 960px;
+  }
+  /*--------------------------------
+  パンくず
+  --------------------------------*/
+  #wrapper .breadcrumb > .inner {
+    max-width: 960px;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl > .inner {
+    max-width: 90%;
+  }
+  /*--------------------------------
+  パンくず
+  --------------------------------*/
+  #wrapper .breadcrumb > .inner {
+    max-width: 90%;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+}

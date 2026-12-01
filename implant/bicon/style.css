@@ -1,0 +1,189 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*タイトル*/
+#wrapper .txt {
+  text-align: left;
+}
+/*--------------------------------
+section01
+--------------------------------*/
+/*画像*/
+#wrapper #sec01 .cont .pic {
+  line-height: 2;
+  text-align: left;
+}
+#wrapper #sec01 .cont .pic img {
+  display: inline-block;
+}
+#wrapper #sec01 .cont .pic img:nth-of-type(2) {
+  margin-left: 6px;
+}
+
+
+/*--------------------------------
+section02
+--------------------------------*/
+/*文字装飾*/
+#wrapper #sec02 .ttl_type01 > span {
+  margin-left: 10px;
+}
+/*biconインプラントの特長*/
+#wrapper .box_type07::after {
+	content: none;
+}
+
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    display: inline-block;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01.png) #e8eff7 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec01 .flexbox .col:first-child {
+    -ms-flex-preferred-size: 69%;
+    flex-basis: 69%;
+  }
+  #wrapper #sec01 .flexbox .col:last-child {
+    -ms-flex-preferred-size: 29%;
+    flex-basis: 29%;
+  }
+
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+		padding-top: 40px;
+		padding-bottom: 80px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #sec02 .flexbox .col:first-child {
+    -ms-flex-preferred-size: 69%;
+    flex-basis: 69%;
+  }
+  #sec02 .flexbox .col:last-child {
+    -ms-flex-preferred-size: 29%;
+    flex-basis: 29%;
+  }
+	#sec02 .flexbox:nth-child(2) .col:first-child {}
+	#sec02 .flexbox:nth-child(2) .col:last-child {}
+
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    margin: 0 auto;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01_sp.png) #e8eff7 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 > .inner {
+    max-width: 90%;
+  }
+
+  /*画像*/
+  #wrapper #sec01 .cont .pic {
+    text-align: center;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+		padding-top: 40px;
+		padding-bottom: 50px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 90%;
+  }
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    background-size: cover;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 .cont .pic img:nth-of-type(2) {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec02 .ttl_type01 > span {
+    margin-left: 0;
+  }
+}

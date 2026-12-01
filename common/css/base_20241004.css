@@ -1,0 +1,953 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+html {
+  font-size: 10px;
+  font-size: 62.5%;
+}
+body {
+  background: url(../img/bg01.gif) repeat left top;
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ",
+    Meiryo, Osaka, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+  -webkit-font-feature-settings: "palt";
+  font-feature-settings: "palt";
+  font-size: 16px;
+  font-size: 1.6em;
+  text-align: justify;
+  line-height: 1.6;
+  color: #4c4948;
+}
+#all {
+  scroll-behavior: smooth;
+}
+.inner {
+  margin: 0 auto;
+  text-align: center;
+}
+
+/*画像*/
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/*余白調整*/
+.mb0 {
+  margin-bottom: 0 !important;
+}
+.mb05 {
+  margin-bottom: 5px !important;
+}
+.mb10 {
+  margin-bottom: 10px !important;
+}
+.mb15 {
+  margin-bottom: 15px !important;
+}
+.mb20 {
+  margin-bottom: 20px !important;
+}
+.mb25 {
+  margin-bottom: 25px !important;
+}
+.mb30 {
+  margin-bottom: 30px !important;
+}
+.mb40 {
+  margin-bottom: 40px !important;
+}
+.mb50 {
+  margin-bottom: 50px !important;
+}
+.mb60 {
+  margin-bottom: 60px !important;
+}
+.mb70 {
+  margin-bottom: 70px !important;
+}
+.mb80 {
+  margin-bottom: 80px !important;
+}
+.mb90 {
+  margin-bottom: 90px !important;
+}
+.mb100 {
+  margin-bottom: 100px !important;
+}
+
+/*リンク*/
+a {
+  color: #4c4948;
+}
+a:link {
+  color: #4c4948;
+  text-decoration: none;
+}
+a:visited {
+  color: #4c4948;
+  text-decoration: none;
+}
+a:hover {
+  color: #999;
+}
+a:active {
+  color: #999;
+  text-decoration: none;
+}
+a img:hover {
+  opacity: 0.8;
+}
+
+/*リンクボタン*/
+a.linkbtn01.lazyloaded {
+  display: inline-block;
+  padding: 8px 40px 8px 3%;
+  background: url(../img/linkbtn_bg01.png) #95b74a no-repeat right 10px
+    center/16px;
+  border-radius: 10px;
+  color: #fff;
+  text-align: center;
+}
+a.linkbtn01.lazyloaded:hover {
+  background-color: #b1cf6e;
+}
+
+/*行揃え*/
+.align_right {
+  text-align: right !important;
+}
+.align_left {
+  text-align: left !important;
+}
+.align_center {
+  text-align: center !important;
+}
+
+/*タイトル*/
+.ttl_none {
+  display: none !important;
+}
+
+/*フレックスボックス - 親要素*/
+.flexbox {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+  /*アイテムを上から下に折り返しする*/
+}
+
+.flexbox.between {
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  /*水平方向：両端のアイテムを余白を空けずに配置し、その他は均等配置*/
+}
+
+.flexbox.center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  /*アイテムを中央に寄せる*/
+}
+
+/*--------------------------------
+header
+--------------------------------*/
+#gheader {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+#gheader > .inner {
+  width: 100%;
+  max-width: 98%;
+  margin: 0 auto;
+}
+#gheader .ttlbox {
+  font-size: 11px;
+}
+#gheader .ttlbox h1,
+#gheader .ttlbox p {
+  display: inline;
+}
+#gheader .ttlbox h1 + p::before {
+  content: "｜";
+}
+#gheader .tel,
+#gheader .address {
+  text-align: right;
+}
+#gheader .tel img {
+  display: inline-block;
+}
+#gheader .address {
+  color: #95b74a;
+}
+
+#gheader .side_fixed {
+  position: fixed;
+  top: 170px;
+  right: 0;
+  z-index: 9999;
+}
+#gheader .side_fixed li {
+  margin-bottom: 16px;
+}
+#gheader .side_fixed li a {
+  display: block;
+  padding: 2px;
+  width: 60px;
+  height: 200px;
+  text-align: center;
+}
+#gheader .side_fixed a.rsv.lazyloaded {
+  background: url(../img/bnr_side_rsv_bg01.png) #f8b62b no-repeat center top
+    10px/30px;
+}
+#gheader .side_fixed a.invi.lazyloaded {
+  background: url(../img/bnr_side_invi_bg01.png) #00acb2 no-repeat center top
+    10px/30px;
+}
+#gheader .side_fixed li span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding-top: 45px;
+  border: 1px solid #fff;
+}
+#gheader .side_fixed li img {
+  display: inline-block;
+}
+
+/*--------------------------------
+gnav
+--------------------------------*/
+/*画像*/
+#gnav img {
+  display: inline-block;
+}
+
+/*--------------------------------
+footer
+--------------------------------*/
+#gfooter.lazyloaded {
+  position: relative;
+}
+#gfooter.lazyloaded::before {
+  content: "";
+  position: absolute;
+  width: 91px;
+  height: 52px;
+  background: url(../img/bg05.png) no-repeat left top/91px;
+}
+
+/*画像*/
+#gfooter img {
+  margin: 0 auto;
+}
+
+/*ページトップへ*/
+#gfooter #pagetop {
+  position: fixed;
+  opacity: 0;
+  z-index: 9999;
+}
+#gfooter #pagetop a.lazyloaded {
+  display: block;
+  width: 50px;
+  height: 50px;
+  padding-top: 24px;
+  background: url(../img/ft_pagetop01.png) #95b74a no-repeat center top 10px/16px;
+  border-radius: 50%;
+  text-align: center;
+  color: #fff;
+  font-size: 10px;
+}
+#gfooter #pagetop.fade-in {
+  opacity: 1;
+  transition: opacity 1s;
+}
+
+/*タイトル*/
+#gfooter .ttl.lazyloaded {
+  padding: 8px 0 8px 40px;
+  text-align: left;
+  background: url(../img/ft_ttl_bg01.png) no-repeat left center/33px;
+  color: #95b74a;
+  font-weight: bold;
+}
+
+/*テキスト*/
+#gfooter .txt {
+  text-align: left;
+}
+
+/*リスト*/
+#gfooter .list_type01 li {
+  margin-bottom: 10px;
+}
+#gfooter .list_type01 li a {
+  display: block;
+  padding: 8px 3% 8px 50px;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  border-radius: 10px;
+}
+#gfooter .list_type01 li a.icon01.lazyloaded {
+  background-image: url(../img/ft_list_bg01.png);
+  background-size: 26px;
+}
+#gfooter .list_type01 li a.icon02.lazyloaded {
+  background-image: url(../img/ft_list_bg02.png);
+  background-size: 26px;
+}
+
+/*ボックス*/
+#gfooter .box_type01 {
+  padding: 25px 3%;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+/*カレンダー*/
+#gfooter .calendar iframe {
+  overflow: hidden;
+  width: 100%;
+  min-height: 430px;
+  border: none;
+}
+
+/*診療時間*/
+#gfooter .timetable > table {
+  width: 100%;
+}
+#gfooter .timetable > table thead {
+  background-color: #95b74a;
+  border-left: 1px solid #95b74a;
+  color: #fff;
+}
+#gfooter .timetable > table thead th {
+  padding: 4px 1%;
+  border-right: 1px solid #fff;
+  vertical-align: middle;
+  font-size: 12px;
+}
+#gfooter .timetable > table thead th:last-child {
+  border-right: 1px solid #95b74a;
+}
+#gfooter .timetable > table tbody {
+  background-color: #fff;
+  border-left: 1px solid #95b74a;
+}
+#gfooter .timetable > table tbody tr {
+  border-bottom: 1px solid #95b74a;
+}
+#gfooter .timetable > table tbody th,
+#gfooter .timetable > table tbody td {
+  padding: 8px 1%;
+  vertical-align: middle;
+}
+#gfooter .timetable > table tbody th {
+  border-right: 1px solid #95b74a;
+  text-align: center;
+}
+#gfooter .timetable > table tbody td {
+  border-right: 1px solid #95b74a;
+  text-align: center;
+}
+
+/*バナー*/
+#gfooter .bnr {
+  margin: 0 auto;
+  text-align: center;
+}
+#gfooter .bnr li {
+  margin-bottom: 10px;
+}
+
+/*サブナビ*/
+#gfooter .sub_nav li {
+  display: inline-block;
+}
+#gfooter .sub_nav li + li::before {
+  content: "｜";
+}
+#gfooter .copy {
+  font-size: 10px;
+}
+
+/*ft_sec01*/
+#gfooter #ft_sec01.lazyloaded {
+  background-image: url(../img/bg04.png);
+  background-color: rgba(248, 182, 43, 0.1);
+  background-repeat: no-repeat;
+  background-size: 137px;
+}
+
+/*LINEバナー*/
+.bnr_line img{
+  width:100%;
+  max-width:270px;
+}
+
+
+#open-chatbot {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  z-index: 10;
+  position: fixed;
+  right: 10px;
+  bottom: 80px;
+}
+
+
+/*================================
+
+　ここからPC・TABLET適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  .pc-none {
+    display: none !important;
+  }
+  .pcTab-none {
+    display: none !important;
+  }
+  /*フレックスボックス - 子要素*/
+  .flexbox .col {
+    flex-basis: 49%;
+  }
+
+  /*--------------------------------
+  header
+  --------------------------------*/
+  #gheader .ttlbox {
+    text-align: right;
+  }
+
+  /*--------------------------------
+  gnav
+  --------------------------------*/
+  #gnav #gnav01 > ul {
+    margin-left: auto;
+    display: table;
+    color: #4c4948;
+  }
+  #gnav #gnav01 > ul > li {
+    position: relative;
+    display: table-cell;
+    vertical-align: middle;
+  }
+  #gnav #gnav01 > ul > li::after {
+    content: "｜";
+  }
+  #gnav #gnav01 > ul > li > a {
+    display: inline-block;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  #gnav #gnav01 > ul > li ul {
+    position: absolute;
+    top: 20px;
+    left: -40px;
+    width: 180px;
+    background-color: rgba(255, 255, 255, 0.9);
+  }
+  #gnav #gnav01 > ul > li ul li {
+    height: 0;
+    overflow: hidden;
+    transition: 0.5s;
+  }
+  #gnav #gnav01 > ul > li:hover ul li {
+    height: 42px;
+    overflow: visible;
+  }
+  #gnav #gnav01 > ul > li ul li a {
+    display: block;
+    padding: 8px;
+    color: #4c4948;
+    border-bottom: 1px dashed #eee;
+  }
+  #gnav #gnav01 > ul > li ul li a:hover {
+    background-color: #b1cf6e;
+  }
+
+  /*--------------------------------
+  footer
+  --------------------------------*/
+  #gfooter.lazyloaded::before {
+    top: -20px;
+    left: 25%;
+  }
+
+
+  /*ページトップへ*/
+  #gfooter #pagetop {
+    right: 10px;
+    bottom: 20px;
+  }
+
+  /*診療時間*/
+  #gfooter .timetable > table thead th:first-child {
+    width: 30%;
+  }
+
+  /*バナー*/
+  #gfooter .bnr li {
+    display: inline-block;
+  }
+
+  /*ft_sec01、02*/
+  #gfooter #ft_sec01.lazyloaded {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-position: right 15% bottom;
+  }
+  #gfooter #ft_sec02 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  #gfooter #ft_sec01 > .inner,
+  #gfooter #ft_sec02 > .inner {
+    max-width: 960px;
+  }
+}
+
+/*================================
+
+　ここからTABLET適用
+
+================================*/
+@media (max-width: 1366px) and (min-width: 897px) {
+  /*--------------------------------
+  footer
+  --------------------------------*/
+  #gfooter.lazyloaded::before {
+    left: 1%;
+  }
+
+  /*ページトップへ*/
+  #gfooter #pagetop {
+    right: 80px;
+    bottom: 20px;
+  }
+
+  
+  #open-chatbot {
+    right: 80px;
+  }
+
+  /*バナー*/
+  #gfooter .bnr {
+    max-width: 90%;
+  }
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 1367px) {
+  /*--------------------------------
+  footer
+  --------------------------------*/
+
+  /*バナー*/
+  #gfooter .bnr {
+    max-width: 55%;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  .tabSp-none {
+    display: none !important;
+  }
+  /*フレックスボックス - 子要素*/
+  .flexbox .col {
+    flex-basis: 100%;
+    margin-bottom: 20px;
+  }
+  .flexbox .col:last-child {
+    margin-bottom: 0;
+  }
+
+  /*--------------------------------
+  header
+  --------------------------------*/
+  #gheader img {
+    margin: 0 auto;
+  }
+  #gheader .ttlbox {
+    max-width: 80%;
+    text-align: left;
+  }
+  #gheader .tel,
+  #gheader .address {
+    text-align: center;
+  }
+
+  /*--------------------------------
+  gnav
+  --------------------------------*/
+  #gnav #gnav02 {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+  }
+
+  /* チェックボックスは非表示に */
+  #gnav #gnav02 .drawer-hidden {
+    display: none;
+  }
+
+  /* ハンバーガーアイコンの設置スペース */
+  #gnav #gnav02 .drawer-open {
+    display: flex;
+    height: 60px;
+    width: 60px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 100; /* 重なり順を一番上に */
+    cursor: pointer;
+  }
+
+  /* ハンバーガーメニューのアイコン */
+  #gnav #gnav02 .drawer-open span,
+  #gnav #gnav02 .drawer-open span:before,
+  #gnav #gnav02 .drawer-open span:after {
+    content: "";
+    display: block;
+    height: 3px;
+    width: 25px;
+    border-radius: 3px;
+    background: #4c4948;
+    transition: 0.5s;
+    position: absolute;
+  }
+
+  /* 三本線のうち一番上の棒の位置調整 */
+  #gnav #gnav02 .drawer-open span:before {
+    bottom: 8px;
+  }
+
+  /* 三本線のうち一番下の棒の位置調整 */
+  #gnav #gnav02 .drawer-open span:after {
+    top: 8px;
+  }
+
+  /* アイコンがクリックされたら真ん中の線を透明にする */
+  #gnav #gnav02 #drawer-check:checked ~ .drawer-open span {
+    background: rgba(255, 255, 255, 0);
+  }
+
+  /* アイコンがクリックされたらアイコンが×印になように上下の線を回転 */
+  #gnav #gnav02 #drawer-check:checked ~ .drawer-open span::before {
+    bottom: 0;
+    transform: rotate(45deg);
+  }
+
+  #gnav #gnav02 #drawer-check:checked ~ .drawer-open span::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  /* メニューのデザイン*/
+  #gnav #gnav02 .drawer-content {
+    position: fixed;
+    top: 0;
+    left: 100%; /* メニューを画面の外に飛ばす */
+    z-index: 99;
+    width: 100%;
+    height: 100%;
+    padding-top: 60px;
+    background-color: #fff;
+    transition: 0.5s;
+  }
+
+  /* アイコンがクリックされたらメニューを表示 */
+  #gnav #gnav02 #drawer-check:checked ~ .drawer-content {
+    left: 0; /* メニューを画面に入れる */
+  }
+  #gnav #gnav02 .drawer-content > ul::after,
+  #gnav #gnav02 .drawer-content > ul li ul::after {
+    content: "";
+    clear: both;
+    display: block;
+  }
+
+  /*メイン*/
+  #gnav #gnav02 .drawer-content > ul {
+    border-top: 1px solid #eee;
+  }
+  #gnav #gnav02 .drawer-content > ul > li {
+    display: block;
+    width: 50%;
+    float: left;
+    border-bottom: 1px solid #eee;
+  }
+  #gnav #gnav02 .drawer-content > ul > li:nth-of-type(3),
+  #gnav #gnav02 .drawer-content > ul > li:nth-of-type(6),
+  #gnav #gnav02 .drawer-content > ul > li:nth-last-of-type(-n + 2) {
+    width: 100%;
+    clear: both;
+  }
+  #gnav #gnav02 .drawer-content > ul > li > a {
+    display: block;
+    padding: 8px 5%;
+    text-align: left;
+    border-right: 1px dashed #eee;
+  }
+  #gnav #gnav02 .drawer-content > ul > li:nth-of-type(3) > a {
+    padding-left: 3%;
+    padding-right: 3%;
+    border-style: none;
+  }
+  #gnav #gnav02 .drawer-content > ul > li > a.rsv.lazyloaded,
+  #gnav #gnav02 .drawer-content > ul > li > a.invi.lazyloaded {
+    padding-left: 35px;
+    padding-right: 3%;
+    border-style: none;
+  }
+  #gnav #gnav02 .drawer-content > ul > li > a.rsv.lazyloaded {
+    background: url(../img/bnr_side_rsv_bg01.png) #f8b62b no-repeat left 10px
+      center/20px;
+    color: #fff;
+  }
+  #gnav #gnav02 .drawer-content > ul > li > a.invi.lazyloaded {
+    background: url(../img/bnr_side_invi_bg01.png) #00acb2 no-repeat left 10px
+      center/20px;
+    color: #fff;
+  }
+
+  /*サブ*/
+  #gnav #gnav02 .drawer-content > ul li ul {
+    margin-top: 8px;
+  }
+  #gnav #gnav02 .drawer-content > ul li li {
+    display: block;
+    width: 50%;
+    float: left;
+  }
+  #gnav #gnav02 .drawer-content > ul li li a {
+    position: relative;
+    display: block;
+    padding: 8px 5% 8px 30px;
+    text-align: left;
+  }
+  #gnav #gnav02 .drawer-content > ul li li a::before {
+    content: "";
+    position: absolute;
+    top: 17px;
+    left: 16px;
+    width: 6px;
+    height: 6px;
+    background-color: #f8b62b;
+    border-radius: 50%;
+  }
+
+  /*--------------------------------
+  footer
+  --------------------------------*/
+  #gfooter.lazyloaded::before {
+    top: -20px;
+    left: 1%;
+  }
+
+  /*ページトップへ*/
+  #gfooter #pagetop {
+    right: 10px;
+    bottom: 60px;
+  }
+
+  /*固定表示*/
+  #gfooter .ft_fixed {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    display: table;
+    width: 100%;
+    z-index: 9999;
+  }
+  #gfooter .ft_fixed li {
+    display: table-cell;
+    vertical-align: middle;
+  }
+  #gfooter .ft_fixed li a {
+    display: block;
+    text-align: center;
+    line-height: 1.3;
+    color: #fff;
+    font-size: 12px;
+    height: 50px;
+  }
+  #gfooter .ft_fixed li a > span {
+    font-size: 16px;
+  }
+  #gfooter .ft_fixed li.first_btn {
+    width: 52%;
+  }
+  #gfooter .ft_fixed li.first_btn a {
+    padding-top: 8px;
+    background-color: #95b74a;
+    border-right: 1px dashed #eee;
+  }
+  #gfooter .ft_fixed li.second_btn {
+    width: 24%;
+  }
+  #gfooter .ft_fixed li.second_btn a {
+    padding-top: 28px;
+    background: url(../img/ft_fixed_bg02.png) #95b74a no-repeat center top 8px/16px;
+    border-right: 1px dashed #eee;
+  }
+  #gfooter .ft_fixed li.third_btn {
+    width: 24%;
+  }
+  #gfooter .ft_fixed li.third_btn a {
+    padding-top: 28px;
+    background: url(../img/ft_fixed_bg03.png) #95b74a no-repeat center top 8px/16px;
+  }
+
+  /*診療時間*/
+  #gfooter .timetable > table thead th:first-child {
+    width: 30%;
+  }
+
+  /*バナー*/
+  #gfooter .bnr {
+    max-width: 90%;
+  }
+
+  /*ft_sec01、02*/
+  #gfooter #ft_sec01.lazyloaded {
+    padding-top: 50px;
+    padding-bottom: 80px;
+    background-position: right bottom;
+  }
+  #gfooter #ft_sec02 {
+    padding-top: 20px;
+    padding-bottom: 100px;
+  }
+  #gfooter #ft_sec01 > .inner,
+  #gfooter #ft_sec02 > .inner {
+    max-width: 90%;
+  }
+
+  
+  #open-chatbot {
+    bottom: 55px;
+    right: 80px;
+  }
+}
+
+/*================================
+
+　ここからTABLETのみ適用
+　※この中には基本的に書き込まないでください
+
+================================*/
+@media (max-width: 896px) and (min-width: 481px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  .pcTab-none {
+    display: none !important;
+  }
+  .tab-none {
+    display: none !important;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  .tabSp-none {
+    display: none !important;
+  }
+  .sp-none {
+    display: none !important;
+  }
+
+  /*リンクボタン*/
+  a.linkbtn01.lazyloaded {
+    display: block;
+  }
+
+  /*--------------------------------
+  footer
+  --------------------------------*/
+  /*カレンダー*/
+  /*
+  .calendar {
+    height: auto;
+    width: 100%;
+    padding: 0px;
+    text-align: center;
+  }
+  .calendar table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+  */
+  #gfooter .calendar iframe {
+    min-height: 480px;
+  }
+
+  /*診療時間*/
+  #gfooter .timetable > table thead th:first-child {
+    width: auto;
+  }
+  #gfooter .timetable > table tbody th {
+    text-align: center;
+  }
+
+  #gfooter #ft_sec02 {
+    padding-top: 20px;
+    padding-bottom: 150px;
+  }
+
+  #gfooter #pagetop {
+    right: 10px;
+  }
+
+}

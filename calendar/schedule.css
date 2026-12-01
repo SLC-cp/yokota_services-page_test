@@ -1,0 +1,191 @@
+@charset "shift_jis";
+
+/* ============================================================================== */
+/* Fumy Teacher's Schedule Board CGI 表示用スタイルシート(Designed for Ver 2.3.0) */
+/* ============================================================================== */
+/* ※モバイル対応版CSS : 2016/09/11 */
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+ページ全体の装飾
+--------------------------------*/
+body {
+  font-family: "メイリオ", Meiryo, "ヒラギノ角ゴ Pro", "Hiragino Kaku Gothic",
+    sans-serif;
+  margin: 0px;
+  padding: 0px;
+  -webkit-text-size-adjust: 100%;
+  color: #646464;
+}
+
+/*リンク*/
+a {
+  color: #4c4948;
+}
+a:link {
+  color: #4c4948;
+  text-decoration: none;
+}
+a:visited {
+  color: #4c4948;
+  text-decoration: none;
+}
+a:hover {
+  color: #999;
+}
+a:active {
+  color: #999;
+  text-decoration: none;
+}
+
+/*--------------------------------
+各パーツ共通の装飾
+--------------------------------*/
+.schedule {
+}
+.schedule table {
+  width: 100%;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+.schedule table th {
+  padding: 4px 1%;/*0.35em 0.5em*/
+  line-height: 1.2;
+}
+.schedule table td {
+  padding: 4px 1%;/*0.35em 0.5em*/
+  line-height: 1.2;
+}
+.schedule caption {
+  font-weight: bold;
+  text-align: left;
+}
+
+/*--------------------------------
+パーツ『1月間スケジュール(カレンダー)』向けの装飾
+--------------------------------*/
+table.monthly {
+  margin-bottom: 1em;
+}
+
+/* ▼カレンダーのヘッダ部分 */
+table.monthly th {
+  width: calc(100% / 7);
+  background-color: #95b74a;
+  border-right: 1px solid #fff;
+  font-weight: normal;
+  font-size: 12px;
+}
+table.monthly th:first-child {
+  border-left: 1px solid #95b74a;
+}
+table.monthly th:last-child {
+  border-right: 1px solid #95b74a;
+}
+/* 平日 */
+table.monthly th.weekdays {
+  color: #fff;
+}
+/* 土曜日 */
+table.monthly th.saturday {
+  color: #fff;
+}
+/* 日曜日 */
+table.monthly th.sunday {
+  color: #fff;
+}
+
+/* ▼カレンダーの本体部分 */
+table.monthly td {
+  background-color: white;
+  border-right: 1px solid #95b74a;
+  border-bottom: 1px solid #95b74a;
+  font-size: 12px;
+  height: 3em;
+}
+table.monthly td:first-child {
+  border-left: 1px solid #95b74a;
+}
+/* 平日 */
+table.monthly td.weekdays {
+  /*color: #44403f;*/
+  background-color: white;
+}
+/*
+土曜日
+table.monthly td.saturday {
+  color: darkblue;
+  background-color: #f0f0ff;
+}
+日曜日
+table.monthly td.sunday {
+  color: red;
+  background-color: #fff0f0;
+}*/
+/* 祝日 */
+table.monthly td.holiday {
+  color: #e04459;
+}
+/* 休診日 */
+table.monthly td.kyuushin {
+  color: #e04459;
+}
+/* 午前のみの|午後縺Eみの */
+table.monthly td.half {
+  color: #9e8d67;
+}
+/*診療日*/
+.none {
+  color: #fff !important;
+  font-size: 0;
+}
+/*空欄*/
+table.monthly td.kara {
+  background-color: #f1f1f1;
+}
+span.holname {
+  padding-left: 2px;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+/* ▼次のカレンダーに進むリンク区画 */
+.nextcalendar {
+  margin: 0 auto;
+  text-align: right;
+}
+.nextcalendar::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+/*--------------------------------
+コピーライト
+--------------------------------*/
+.copyright {
+  /* display: none; */
+  text-align: center;
+  font-size:12px;
+  margin:5px auto 0;
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+/* ▼モバイル向け装飾 */
+@media all and (max-width: 479px) {
+  /* ▼カレンダーのヘッダ部分
+  table.monthly th,
+  table.monthly td {
+    font-size: 0.75em; * 文字サイズを小さくする *
+    padding: 0.35em 1px; * 左右の余白を最小限にする *
+  }
+  */
+}

@@ -1,0 +1,604 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.lower_flex01_item_ttl {
+    line-height: 1.6;
+}
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+    border-radius: 0;
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+
+.services_flow .lower_border_box {
+    margin-bottom: 0px;
+}
+.services_flow_inner {
+    max-width: 920px;
+    margin: 0 auto 30px;
+}
+
+.services_flow_inner .lower_ttl02 {
+    max-width: 920px;
+    font-size: clamp(22px, 20 / 524 * 70vw, 26px);
+    letter-spacing: 1px;
+}
+
+.services_flow_inner .lower_flex01_item_ttl + .txt {
+    color: #3e3e3e;
+}
+
+.services_flow_flex {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.services_flow_flex img {
+    margin: 0 auto;
+}
+
+.services_flow_txt {
+    max-width: 561px;
+}
+.services_flow_txt .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.lower_flex02_txt .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.services_point .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.services_flow_step {
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+
+
+/* 一般歯科 */
+
+.general_pic_wrap {
+    width: 200px;
+}
+.general_pic_p {
+    background-color: #c0b5b2;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    height: 83px;
+    line-height: 1.5;
+    text-align: center;
+}
+.general_pic_flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.general_pic_txt {
+    color: var(--color03);
+    font-size: clamp(18px, 20 / 524 * 70vw, 20px);
+    text-align: left;
+    margin-bottom: 20px;
+    justify-content: flex-start;
+}
+
+/* 小児歯科 */
+
+.periodontal_icon_wrap {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+#pediatric_flex_check li {
+    width: 100%;
+}
+
+.lower_flex03_item.lower_border_box {
+    padding-inline: 15px;
+    margin-bottom: 0;
+}
+
+
+.right_over_pic_wrap.lower_flex01 {
+    gap: 20px 16px;
+}
+.right_over_pic_wrap .lower_flex01_img {
+    max-width: 510px;
+}
+.right_over_pic {
+    position: relative;
+    right: -17px;
+}
+
+/* 歯周病 */
+
+#Periodontal_wrap .point_item_txt {
+    padding-top: 0;
+}
+
+#Periodontal_wrap .lower_grey_bg .txt {
+    line-height: 1.7;
+}
+
+#Periodontal_wrap .lower_grey_bg {
+    padding-inline: 49px;
+}
+
+.list_pointer .lower_flex01_item {
+    max-width: 400px;
+    width: 100%;
+}
+.lower_flex01.list_pointer li::before {
+    content: "・ ";
+}
+
+.perio_grn_ttl {
+    border: solid 1px #95b74a;
+    color: #95b74a;
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+    padding: 8px 30px;
+    margin-bottom: 30px;
+}
+
+.lower_ttl03_line2 .lower_ttl03 {
+    min-height: 67px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* 義歯（入れ歯） */
+
+#denture_type .point_item {
+    padding: 40px 13px;
+    margin-bottom: 40px;
+}
+
+#denture_type .lower_flex03_item:nth-of-type(2) .point_item {
+    border-width: 3px;
+    outline: solid 2px #c0b5b2;
+    outline-offset: -10px;
+}
+
+.denture_type_p {
+    border-radius: 4px;
+    background-color: #abba89;
+    color: #fff;
+    font-size: clamp(16px, 20 / 524 * 70vw, 18px);
+    line-height: 1.667;
+    letter-spacing: 1px;
+    min-height: 170px;
+    padding: 25px 20px;
+    position: relative;
+    margin-bottom: 40px;
+}
+.denture_type_p::before {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 17px 13.5px 0 13.5px;
+    border-color: #abba89 transparent transparent transparent;
+}
+
+.denture_box .txt {
+    font-size: 16px;
+}
+.denture_box .lower_border_box {
+    max-width: 280px;
+    padding: 25px 16px;
+    margin-bottom: 0;
+    width: 48%;
+}
+.denture_box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px 5px;
+    margin-bottom: 40px;
+}
+
+.grn_blur {
+    background-color: #e6f2cc;
+    box-shadow: 0px 0px 20px 15px #e6f2cc;
+    opacity: 0.8;
+    margin-bottom: 80px;
+    padding: 15px;
+}
+
+
+/* セラミック */
+
+#Ceramic_wrap .point_item_txt {
+    padding-top: 0;
+}
+.medical_type {
+    border: solid 1px #c0b5b2;
+    color: var(--color01);
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+    font-weight: 500;
+    padding: 8px 0;
+    line-height: 1.1;
+    text-align: center;
+    margin: 20px auto 15px;
+    max-width: 100%;
+    width: 562px;
+}
+.--hoken {
+    color: var(--color03);
+    border-color: var(--color03);
+}
+
+/* ホワイトニング */
+#whitening_flex .lower_flex02_item {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: max-content;
+    gap: 50px;
+    justify-content: flex-end;
+}
+
+.whitening_circle_wrap {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+.whitening_circle {
+    border: solid 1px #c0b5b2;
+    border-radius: 50%;
+    color: #786967;
+    font-size: 16px;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 124px;
+    width: 124px;
+}
+
+
+.whitening_flow_num {
+    content: "";
+    background-color: #c0b5b2;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 20px;
+    position: absolute;
+    top: -20px;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 40px;
+    height: 40px;
+    width: 40px;
+    z-index: 1;
+}
+
+.whitening_flow .lower_flex04_item:last-of-type:before {
+    content: none;
+}
+.whitening_flow .lower_flex04_item::before {
+    content: "";
+    border-style: solid;
+    border-width: 20px 0 20px 25px;
+    border-color: transparent transparent transparent #95b74a;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    position: absolute;
+    right: -35px;
+    top: 35%;
+    z-index: 1;
+}
+
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    
+    .lower_inner a.btn_link {
+        margin: 20px auto 0;
+    }
+    .lower_grey_bg {
+        padding: 20px;
+    }
+
+    .services_flow_flex {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .services_flow_txt {
+        /* order: 2; */
+    }
+
+    .right_over_pic {
+        right: 0;
+    }
+
+    .periodontal_icon_wrap {
+        max-width: 100%;
+        gap: 10px;
+        justify-content: space-around;
+    }
+
+    #Periodontal_wrap .lower_grey_bg {
+        padding-inline: 25px;
+    }
+
+    #denture_type .lower_flex03_item {
+        max-width: calc((100% - 20px) / 3);
+    }
+    #denture_type {
+        gap: 40px 5px;
+    }
+    .denture_type_p {
+        font-size: clamp(16px, 20 / 1024* 70vw, 18px);
+        padding: 15px;
+    }
+    #denture_type .point_item {
+        margin-bottom: 20px;
+    }
+
+    .denture_box img {
+        order: 2;
+    }
+    .denture_box {
+        justify-content: space-around;
+        gap: 15px 5px;
+    }
+    .denture_box .lower_border_box {
+        width: 48%;
+        max-width: max-content;
+    }
+
+
+    #whitening_flex .lower_flex02_item {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: max-content;
+        gap: 20px 50px;
+
+    }
+    #whitening_flex .point_border {
+        margin: 40px 0;
+    }
+    .whitening_flow {
+        gap: 60px 10px;
+    }
+    .whitening_flow .lower_flex04_ttl {
+        font-size: clamp(18px, 20 / 1024* 70vw, 20px);
+    }
+    .whitening_flow .lower_flex04_item {
+        max-width: calc((100% - 60px) / 4);
+        padding-inline: 10px;
+    }
+
+    .ceramic_type .lower_flex04_item .txt {
+        min-height: 120px;
+    }
+
+
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+    .general_pic_txt {
+        text-align: center;
+        justify-content: center;
+    }
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+    .point_item_txt {
+        width: 100%;
+    }
+
+    
+    #denture_type .lower_flex03_item {
+        max-width: 100%;
+    }
+    .denture_type_p {
+        min-height: auto;
+    }
+
+    .whitening_flow .lower_flex04_item {
+        max-width: max-content;
+        padding-inline: 10px;
+    }
+    .whitening_flow .lower_flex04_item::before {
+        border-width: 25px 20px 0 20px;
+        border-color: #95b74a transparent transparent transparent;
+        top: 97%;
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+    }
+
+    #whitening_flex .lower_flex02_item {
+        justify-content: space-around;
+    }
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .point_item {
+        padding: 20px;
+    }
+    .general_pic_txt {
+        text-align: center;
+    }
+
+    .periodontal_icon_wrap img {
+        max-width: 48%;
+    }
+
+    .denture_box .lower_border_box {
+        width: 100%;
+    }
+
+    .whitening_flow .lower_flex04_item {
+        padding-top: 20px;
+    }
+
+    .txt_indent2 {
+        text-indent: -1.15em;
+        padding-left: 1em;
+        text-align: left;
+        letter-spacing: 0;
+
+    }
+
+}
+@media screen and (max-width: 374px) {
+
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /whatsnew/
+Disallow: /calendar/
+Disallow: /test/
+
+Sitemap: https://www.yokotadc.com/sitemap.xml

@@ -1,0 +1,442 @@
+@charset "utf-8";
+/*================================
+
+診療内容 個別ページ（/services/◯◯/）用
+既存の services.css に追加で読み込む
+
+================================*/
+
+/* 上部バーの院名テキスト（個別ページでは h1 を本文側に置く） */
+.seo-message {
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+}
+
+/* ページ見出し（h1） */
+.services_detail .lower_ttl04 h1 {
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+}
+
+/* リード文 */
+.sv_lead {
+    margin-bottom: 60px;
+}
+
+/* キャッチコピー（h2 化したもの） */
+.services_detail h2.lower_flex01_item_ttl {
+    display: block;
+}
+
+/* ---------- 詳細解説セクション ---------- */
+.sv_article {
+    padding-top: 80px;
+}
+.sv_article .lower_ttl01.sv_h2 {
+    margin-top: 80px;
+    margin-bottom: 35px;
+    padding: 20px 15px;
+    line-height: 1.4;
+}
+.sv_article .lower_inner > .lower_ttl01.sv_h2:first-child {
+    margin-top: 0;
+}
+.sv_article .lower_ttl01.sv_h2 h2 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+.sv_h3 {
+    color: var(--color01);
+    font-size: clamp(20px, 20 / 524 * 70vw, 24px);
+    font-weight: 600;
+    line-height: 1.5;
+    border-left: solid 5px var(--color03);
+    padding: 2px 0 2px 15px;
+    margin: 45px 0 20px;
+}
+.sv_p {
+    margin-bottom: 20px;
+}
+.sv_article .txt a {
+    color: #6f9226;
+    text-decoration: underline;
+    word-break: normal;
+}
+.sv_article .txt a:hover {
+    text-decoration: none;
+}
+
+/* 箇条書き */
+.sv_list {
+    background-color: #f7f5f4;
+    padding: 25px 30px;
+    margin: 0 0 25px;
+}
+.sv_list li {
+    color: var(--color01);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 1px;
+    position: relative;
+    padding-left: 38px;
+}
+.sv_list li + li {
+    margin-top: 10px;
+}
+.sv_list li::before {
+    content: "";
+    background: url(../common_new/img/checkmark.png) no-repeat center / contain;
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    left: 0;
+    top: 4px;
+}
+
+/* 表 */
+.sv_table_wrap {
+    overflow-x: auto;
+    margin: 0 0 25px;
+}
+.sv_table {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--color01);
+    font-size: 17px;
+    line-height: 1.7;
+}
+.sv_table th,
+.sv_table td {
+    border: solid 1px #c0b5b2;
+    padding: 14px 16px;
+    text-align: left;
+    vertical-align: middle;
+    font-weight: 500;
+}
+.sv_table thead th {
+    background-color: #95b74a;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+.sv_table tbody th {
+    background-color: #f3f7e8;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* 流れ（STEP） */
+.sv_flow {
+    list-style: none;
+    margin: 0 0 25px;
+    padding: 0;
+}
+.sv_flow_item {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    border: solid 1px #c0b5b2;
+    padding: 20px 25px;
+    position: relative;
+}
+.sv_flow_item + .sv_flow_item {
+    margin-top: 28px;
+}
+.sv_flow_item + .sv_flow_item::before {
+    content: "";
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    margin-left: -10px;
+    border-style: solid;
+    border-width: 12px 10px 0 10px;
+    border-color: #cbe591 transparent transparent transparent;
+}
+.sv_flow_num {
+    flex: 0 0 76px;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background-color: #95b74a;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.sv_flow_num em {
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 600;
+}
+.sv_flow_body {
+    flex: 1;
+    min-width: 0;
+}
+.sv_flow_ttl {
+    color: var(--color01);
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+/* 写真 */
+.sv_figs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px 30px;
+    margin: 30px 0 30px;
+}
+.sv_fig {
+    margin: 0;
+    max-width: 475px;
+    text-align: center;
+}
+.sv_figs--2 .sv_fig {
+    max-width: calc((100% - 30px) / 2);
+}
+.sv_figs--3 .sv_fig {
+    max-width: calc((100% - 60px) / 3);
+}
+.sv_fig img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.sv_fig figcaption {
+    color: var(--color01);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+/* よくある質問 */
+.sv_faq_item {
+    border: solid 1px #c0b5b2;
+    margin-bottom: 20px;
+}
+.sv_faq_q,
+.sv_faq_a {
+    position: relative;
+    padding: 20px 25px 20px 75px;
+}
+.sv_faq_q {
+    background-color: #f7f5f4;
+    color: var(--color01);
+    font-size: clamp(18px, 20 / 524 * 70vw, 20px);
+    font-weight: 600;
+    line-height: 1.6;
+}
+.sv_faq_q::before,
+.sv_faq_a::before {
+    position: absolute;
+    left: 22px;
+    top: 16px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 36px;
+    text-align: center;
+}
+.sv_faq_q::before {
+    content: "Q";
+    background-color: #95b74a;
+    color: #fff;
+}
+.sv_faq_a::before {
+    content: "A";
+    background-color: #fff;
+    border: solid 1px #95b74a;
+    color: #95b74a;
+    line-height: 34px;
+}
+.sv_faq_a .txt + .txt {
+    margin-top: 10px;
+}
+
+/* ---------- ご予約・関連ページ ---------- */
+.sv_related {
+    padding-top: 80px;
+    border-bottom: none;
+}
+.sv_cta {
+    border: solid 3px #cbe591;
+    padding: 35px 30px;
+    margin-bottom: 70px;
+    text-align: center;
+}
+.sv_cta_ttl {
+    color: var(--color01);
+    font-size: clamp(22px, 20 / 524 * 70vw, 28px);
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+.sv_cta_txt.txt {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.sv_cta_btns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+}
+.sv_cta_btns a.btn_link {
+    margin: 0;
+    width: 100%;
+    max-width: 320px;
+    font-size: 18px;
+    padding: 20px 10px;
+}
+.sv_related .lower_ttl02 {
+    font-size: clamp(20px, 20 / 524 * 70vw, 24px);
+}
+.sv_related_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 2%;
+}
+.sv_related_list li {
+    width: 32%;
+}
+.sv_related_list a {
+    display: block;
+    border: solid 1px #c0b5b2;
+    color: var(--color01);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    padding: 16px 30px 16px 16px;
+    position: relative;
+    height: 100%;
+    box-sizing: border-box;
+    transition: background-color .3s;
+}
+.sv_related_list a::after {
+    content: "";
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    width: 7px;
+    height: 7px;
+    margin-top: -5px;
+    border-top: solid 2px #95b74a;
+    border-right: solid 2px #95b74a;
+    transform: rotate(45deg);
+}
+.sv_related_list a:hover {
+    background-color: #f3f7e8;
+}
+
+/* 一覧ページ（/services/）の「詳しく見る」ボタン */
+.sv_more {
+    margin-top: 40px;
+    text-align: center;
+}
+
+@media screen and (max-width: 700px) {
+    .sv_lead {
+        margin-bottom: 40px;
+    }
+    .sv_article,
+    .sv_related {
+        padding-top: 50px;
+    }
+    .sv_article .lower_ttl01.sv_h2 {
+        margin-top: 55px;
+        margin-bottom: 25px;
+    }
+    .sv_h3 {
+        margin: 35px 0 15px;
+    }
+    .sv_list {
+        padding: 20px 18px;
+    }
+    .sv_list li {
+        font-size: 16px;
+        padding-left: 32px;
+    }
+    .sv_list li::before {
+        width: 20px;
+        height: 20px;
+    }
+    .sv_table {
+        font-size: 15px;
+        min-width: 560px;
+    }
+    .sv_table th,
+    .sv_table td {
+        padding: 10px 12px;
+    }
+    .sv_flow_item {
+        gap: 15px;
+        padding: 16px 15px;
+    }
+    .sv_flow_num {
+        flex-basis: 58px;
+        width: 58px;
+        height: 58px;
+        font-size: 11px;
+    }
+    .sv_flow_num em {
+        font-size: 22px;
+    }
+    .sv_figs {
+        gap: 15px;
+    }
+    .sv_figs--2 .sv_fig,
+    .sv_figs--3 .sv_fig {
+        max-width: calc((100% - 15px) / 2);
+    }
+    .sv_fig figcaption {
+        font-size: 14px;
+    }
+    .sv_faq_q,
+    .sv_faq_a {
+        padding: 16px 15px 16px 58px;
+    }
+    .sv_faq_q::before,
+    .sv_faq_a::before {
+        left: 12px;
+        top: 14px;
+        width: 34px;
+        height: 34px;
+        font-size: 18px;
+        line-height: 32px;
+    }
+    .sv_faq_a::before {
+        line-height: 30px;
+    }
+    .sv_cta {
+        padding: 25px 15px;
+        margin-bottom: 50px;
+    }
+    .sv_related_list li {
+        width: 49%;
+    }
+    .sv_related_list a {
+        font-size: 15px;
+        padding: 14px 24px 14px 12px;
+    }
+}
+@media screen and (max-width: 480px) {
+    .sv_related_list li {
+        width: 100%;
+    }
+}

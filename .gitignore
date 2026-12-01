@@ -1,0 +1,8 @@
+# 管理画面のパスワードを含むCGI（GitHubには上げない）
+whatsnew/cgi/
+calendar/*.cgi
+
+# OS・ログ
+.DS_Store
+Thumbs.db
+*.log

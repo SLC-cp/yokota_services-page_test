@@ -1,0 +1,302 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*タイトル*/
+#wrapper .txt {
+  text-align: left;
+}
+/*--------------------------------
+section01
+--------------------------------*/
+#wrapper #sec01 {
+}
+
+/*画像*/
+#wrapper #sec01 .cont .pic {
+  line-height: 2;
+  text-align: left;
+}
+#wrapper #sec01 .cont .pic img {
+  display: inline-block;
+}
+#wrapper #sec01 .cont .pic img:nth-of-type(2) {
+  margin-left: 6px;
+}
+
+/*ボックス*/
+#wrapper #sec01 .box_type04.lazyloaded {
+  background-image: url(./img/sec01_bg01.png), url(../common/img/bg06.png);
+  background-repeat: no-repeat, repeat;
+  text-align: left;
+}
+
+/*--------------------------------
+section02
+--------------------------------*/
+#wrapper #sec02 {
+}
+
+/*文字装飾*/
+#wrapper #sec02 .ttl_type01 > span {
+  margin-left: 10px;
+}
+
+/*--------------------------------
+section03
+--------------------------------*/
+/*文字装飾*/
+#wrapper #sec03 .ttl_type01 > span {
+  margin-left: 10px;
+}
+
+/*--------------------------------
+section04
+--------------------------------*/
+/*文字装飾*/
+#wrapper #sec04 .ttl_type01 > span {
+  margin-left: 10px;
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    display: inline-block;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01.png?2) #e8eff7 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec01 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec01 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*ボックス*/
+  #wrapper #sec01 .box_type04.lazyloaded {
+    padding-right: 30%;
+    background-position: right top, left top;
+    background-size: 305px, 4px;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 40px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec02 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec02 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 40px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05 {
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 960px;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    margin: 0 auto;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01_sp.png?2) #e8eff7 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 > .inner {
+    max-width: 90%;
+  }
+
+  /*画像*/
+  #wrapper #sec01 .cont .pic {
+    text-align: center;
+  }
+
+  /*ボックス*/
+  #wrapper #sec01 .box_type04.lazyloaded {
+    padding-right: 30%;
+    background-position: right top, left top;
+    background-size: 305px, 4px;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 40px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 40px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 90%;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    background-size: cover;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  /*ボックス*/
+  #wrapper #sec01 .box_type04.lazyloaded {
+    padding-top: 190px;
+    padding-left: 3%;
+    padding-right: 3%;
+    background-position: right top, left top;
+    background-size: 305px, 4px;
+    text-align: center;
+  }
+  #wrapper #sec01 .cont .pic img:nth-of-type(2) {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec02 .ttl_type01 > span {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec03 .ttl_type01 > span {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec04 .ttl_type01 > span {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,279 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 500;
+    text-align: justify;
+    color: #3e3e3e;
+}
+
+.lower_grey_bg .txt {
+    color: var(--color01);
+}
+
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+.point_item .lower_ttl02 {
+    max-width: 100%;
+}
+.lower_border_box .lower_ttl02 {
+    max-width: 100%;
+    text-align: left;
+}
+.lower_border_box.lower_flex03_item {
+    margin-bottom: 0;
+    padding: 30px;
+}
+
+.lower_border_box.lower_flex03_item .txt {
+    line-height: 1.667;
+}
+
+.lower_border_box .point_item_txt {
+    padding-top: 0;
+    max-width: 561px;
+}
+
+.lower_border_box .point_item_txt .lower_flex01_item_ttl {
+    line-height: 1.5;
+}
+
+
+.point_item {
+    margin-bottom: 60px;
+}
+
+.point_item_flex {
+    padding-top: 0;
+}
+
+#unapproved .txt {
+    margin-bottom: 20px;
+}
+#unapproved .lower_flex01_item_ttl {
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+}
+
+
+#effect {
+    flex-wrap: wrap;
+    gap: 20px;
+}
+#effect .lower_flex01_item {
+    margin-bottom: 20px;
+    max-width: 480px;
+    padding-inline: 20px;
+    width: 48%;
+}
+#effect .effect_flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.effect_flex_txt .txt {
+    letter-spacing: 0;
+}
+.effect_flex_txt {
+    flex: 1;
+    max-width: 260px;
+}
+
+#risk {
+    padding-inline: 30px;
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+
+    #effect .effect_flex {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .effect_flex_txt .lower_flex01_item_ttl {
+        /* text-align: center; */
+    }
+    .effect_flex_txt {
+        max-width: 100%;
+        flex: auto;
+    }
+
+    .lower_inner a.btn_link {
+        margin: 20px auto 0;
+    }
+    .lower_grey_bg {
+        padding: 20px;
+    }
+
+    .lower_border_box.lower_flex03_item {
+        max-width: calc((100% - 40px) / 3);
+        padding-inline: 20px;
+    }
+
+    .check_list {
+        width: fit-content;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .check_list li {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+    .lower_border_box.lower_flex03_item {
+        max-width: 100%;
+    }
+
+    
+    #effect .lower_flex01_item {
+        width: 100%;
+    }
+
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .lower_flex01_item_ttl {
+        text-align: left;
+        font-size: clamp(19px, 20 / 524* 70vw, 24px);
+    }
+
+
+}
+@media screen and (max-width: 374px) {
+    .lower_flex01_item_ttl {
+        font-size: clamp(19px, 20 / 524* 70vw, 24px);
+    }
+}
