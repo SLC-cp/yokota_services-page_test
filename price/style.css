@@ -1,0 +1,544 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*タイトル*/
+#wrapper .ttl {
+  font-weight: bold;
+}
+#wrapper .ttl .balloon {
+  display: inline-block;
+  position: relative;
+  margin-bottom: 15px;
+  padding: 4px 3%;
+  background-color: #f8b62b;
+  border-radius: 10px;
+  color: #fff;
+}
+#wrapper .ttl .balloon::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top: 10px solid #f8b62b;
+}
+
+/*テーブル01、02*/
+#wrapper .table_type01 > table,
+#wrapper .table_type02 > table {
+  width: 100%;
+}
+#wrapper .table_type01 > table th,
+#wrapper .table_type01 > table td,
+#wrapper .table_type02 > table th,
+#wrapper .table_type02 > table td {
+  vertical-align: middle;
+}
+#wrapper .table_type01 > table thead th,
+#wrapper .table_type02 > table thead th {
+  padding: 4px 3%;
+  background-color: #fff1b7;
+}
+#wrapper .table_type01 > table tbody th,
+#wrapper .table_type01 > table tbody td,
+#wrapper .table_type02 > table tbody th,
+#wrapper .table_type02 > table tbody td {
+  padding: 16px 3%;
+}
+
+/*--------------------------------
+section01
+--------------------------------*/
+#wrapper #sec01.lazyloaded {
+  background-image: url(../common/img/bg03_right.png);
+  background-repeat: no-repeat;
+}
+
+/*--------------------------------
+section02
+--------------------------------*/
+#wrapper #sec02 {
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*--------------------------------
+section03
+--------------------------------*/
+#wrapper #sec03.lazyloaded {
+  background-image: url(../common/img/bg03_left.png);
+  background-repeat: no-repeat;
+}
+
+/*--------------------------------
+section04
+--------------------------------*/
+#wrapper #sec04 {
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*--------------------------------
+section05
+--------------------------------*/
+#wrapper #sec05.lazyloaded {
+  background-image: url(../common/img/bg03_right.png);
+  background-repeat: no-repeat;
+}
+
+/*--------------------------------
+section06
+--------------------------------*/
+#wrapper #sec06 {
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*--------------------------------
+section07
+--------------------------------*/
+#wrapper #sec07.lazyloaded {
+  background-image: url(../common/img/bg03_left.png);
+  background-repeat: no-repeat;
+}
+
+/*================================
+
+　ここからPC・TABLET適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    display: inline-block;
+  }
+
+  /*テキスト*/
+  p.price {
+    text-align: right;
+  }
+  dl.price {
+    text-align: right;
+  }
+
+  /*テーブル01*/
+  #wrapper .table_type01 > table thead th {
+    border-right: 1px solid #fff;
+  }
+  #wrapper .table_type01 > table thead th:first-child {
+    width: 40%;
+  }
+  #wrapper .table_type01 > table thead th:first-child {
+    border-left: 1px solid #f8f4e3;
+  }
+  #wrapper .table_type01 > table thead th:last-child {
+    border-right: 1px solid #f8f4e3;
+  }
+  #wrapper .table_type01 > table tbody tr {
+    border-bottom: 1px solid #ebedf0;
+  }
+  #wrapper .table_type01 > table tbody th,
+  #wrapper .table_type01 > table tbody td {
+    background-color: rgba(255, 255, 255, 0.7);
+  }
+  #wrapper .table_type01 > table tbody th {
+    border-left: 1px solid #ebedf0;
+    border-right: 1px solid #ebedf0;
+  }
+  #wrapper .table_type01 > table tbody td {
+    border-right: 1px solid #ebedf0;
+  }
+
+  /*テーブル02*/
+  #wrapper .table_type02 > table thead th {
+    border-right: 1px solid #fff;
+  }
+  #wrapper .table_type02 > table thead th:first-child {
+    border-left: 1px solid #f8f4e3;
+  }
+  #wrapper .table_type02 > table thead th:last-child {
+    border-right: 1px solid #f8f4e3;
+  }
+  #wrapper .table_type02 > table tbody tr {
+    border-bottom: 1px solid #ebedf0;
+  }
+  #wrapper .table_type02 > table tbody th,
+  #wrapper .table_type02 > table tbody td {
+    background-color: rgba(255, 255, 255, 0.7);
+  }
+  #wrapper .table_type02 > table tbody th {
+    border-left: 1px solid #ebedf0;
+    border-right: 1px solid #ebedf0;
+  }
+  #wrapper .table_type02 > table tbody td {
+    border-right: 1px solid #ebedf0;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01.png?2) #443933 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01.lazyloaded {
+    padding-top: 0;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03.lazyloaded {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05.lazyloaded {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  #wrapper #sec06 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec06 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec07 > .inner {
+    max-width: 960px;
+  }
+  /*テキスト*/
+  #wrapper #sec07 dl.price::after {
+    content: "";
+    clear: both;
+    display: block;
+  }
+  #wrapper #sec07 dl.price dt {
+    display: inline-block;
+  }
+  #wrapper #sec07 dl.price dd {
+    display: inline-block;
+    margin-left: 10px;
+  }
+
+  /*テーブル02*/
+  #wrapper #sec07 .table_type02 thead th:first-child {
+    width: 20%;
+  }
+}
+
+/*================================
+
+　ここからTABLET適用
+
+================================*/
+@media (max-width: 1366px) and (min-width: 897px) {
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01.lazyloaded {
+    background-position: right -50px bottom -100px;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03.lazyloaded {
+    background-position: left -50px bottom -100px;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05.lazyloaded {
+    background-position: right -50px bottom -100px;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    background-position: left -50px bottom -100px;
+  }
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 1367px) {
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01.lazyloaded {
+    background-position: right 15% bottom -100px;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03.lazyloaded {
+    background-position: left 15% bottom -100px;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05.lazyloaded {
+    background-position: right 15% bottom -100px;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    background-position: left 15% bottom -100px;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    margin: 0 auto;
+  }
+
+  /*テキスト*/
+  p.price {
+    text-align: center;
+  }
+  dl.price {
+    text-align: center;
+  }
+
+  /*テーブル01*/
+  #wrapper .table_type01 > table thead th {
+    display: none;
+  }
+  #wrapper .table_type01 > table tbody tr {
+    display: block;
+    margin-bottom: 40px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid #ebedf0;
+  }
+  #wrapper .table_type01 > table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+  #wrapper .table_type01 > table tbody th,
+  #wrapper .table_type01 > table tbody td {
+    display: block;
+  }
+  #wrapper .table_type01 > table tbody th {
+    border-bottom: 1px dashed #ebedf0;
+  }
+
+  /*テーブル02*/
+  #wrapper .table_type02 > table thead th {
+    display: none;
+  }
+  #wrapper .table_type02 > table tbody tr {
+    display: block;
+    margin-bottom: 40px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid #ebedf0;
+  }
+  #wrapper .table_type02 > table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+  #wrapper .table_type02 > table tbody th,
+  #wrapper .table_type02 > table tbody td {
+    display: block;
+  }
+  #wrapper .table_type02 > table tbody th {
+    border-bottom: 1px dashed #ebedf0;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01_sp.png?2) #443933 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01.lazyloaded {
+    padding-bottom: 50px;
+    background-position: right -50px bottom -50px;
+    background-size: 200px;
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03.lazyloaded {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-position: left -50px bottom -50px;
+    background-size: 200px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05.lazyloaded {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-position: right -50px bottom -50px;
+    background-size: 200px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  #wrapper #sec06 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec06 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-position: left -50px bottom -50px;
+    background-size: 200px;
+  }
+  #wrapper #sec07 > .inner {
+    max-width: 90%;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    background-size: cover;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01.lazyloaded {
+    background-position: right -20px bottom -20px;
+  }
+}

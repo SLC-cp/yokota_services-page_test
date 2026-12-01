@@ -1,0 +1,439 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.lower_flex01_item_ttl {
+    line-height: 1.6;
+}
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+}
+
+.btn_link_wrap a.btn_link {
+    font-size: 18px;
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+.btn_link_flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0px 60px;
+    margin-bottom: 60px;
+}
+
+
+.btn_link_flex a.btn_link {
+    margin-bottom: 0;
+}
+.btn_link_flex .btn_link_wrap {
+    width: 100%;
+    max-width: 420px;
+}
+
+
+.lower_ttl02 {
+    font-size: clamp(18px, 20 / 524 * 70vw, 24px);
+    line-height: 1.5;
+}
+
+.price_links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px 35px;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.price_links_a:hover {
+    opacity: 0.7;
+}
+.price_links_a {
+    max-width: 310px;
+    width: 100%;
+    transition: 0.5s;
+}
+
+.price_links_p {
+    background-color: #d0bda0;
+    color: #fff;
+    font-size: 18px;
+    padding-top: 10px;
+    position: relative;
+    text-align: center;
+    /* font-size: clamp(16px, 20 / 524 * 70vw, 18px); */
+    width: 100%;
+    height: 60px;
+}
+
+.price_links_p::after {
+    content: "";
+    border-style: solid;
+    border-width: 10px 14px 0 14px;
+    border-color: #fff transparent transparent transparent;
+    display: inline-block;
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 10px;
+    margin: 0 auto;
+    width: 0;
+    height: 0;
+}
+
+.price_tbl ,.price_tbl td,.price_tbl th {
+	border: 1px solid #ded6d4;
+	border-collapse: collapse;
+}
+.price_tbl td,.price_tbl th {
+    color: #786967;
+    font-size: clamp(16px, 20 / 524 * 70vw, 18px);
+    font-weight: 500;
+	padding: 15px 20px;
+    letter-spacing: 0;
+    line-height: 1.3;
+    text-align: center;
+    vertical-align: middle;
+}
+.price_tbl {
+    width: 100%;
+    table-layout: fixed;
+}
+.price_tbl th {
+	background: #f0f4e8;
+}
+
+.price_thead td {
+    background-color: #abba89;
+    border-color: #fff;
+    color: #fff;
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+}
+
+.implant_tbl th + td {
+    text-align: right;
+    letter-spacing: 0;
+    line-height: 1.5;
+}
+.orthodontics_tbl td.text_left {
+    padding-left: 25px;
+}
+.orthodontics_tbl {
+    table-layout: auto;
+}
+.orthodontics_tbl thead em {
+    font-size: 18px;
+}
+.orthodontics_tbl thead span {
+    font-size: 16px;
+    display: block;
+}
+.orthodontics_tbl thead td {
+    padding-block: 5px;
+}
+.orthodontics_tbl td {
+    padding: 18px 10px;
+    -webkit-font-feature-settings: normal;
+    font-feature-settings: normal;
+    font-family: "Noto Serif JP";
+    letter-spacing: 0;
+}
+.orthodontics_tbl th span{
+	-ms-writing-mode: vertical-lr;
+	-webkit-writing-mode: vertical-lr;
+	writing-mode: vertical-lr;
+    min-height: 80px;
+
+}
+.orthodontics_tbl th {
+    min-width: 60px;
+    border-right-color: #fff;
+}
+
+.orthodontics_tbl_thead1 {
+    width: 57.5%;
+}
+
+.orthodontics_tbl tbody td {
+    font-size: 16px;
+    padding: 18px 2px;
+}
+
+
+.orthodontics_tbl td.text_left {
+    padding-left: 20px;
+}
+
+.orthodontics_tbl thead td {
+    line-height: 1;
+}
+
+.orthodontics_tbl thead span {
+    line-height: 1.3;
+}
+
+.orthodontics_tbl th {
+    border-right-color: #ded6d4;
+}
+
+.tbl_bg05 td {
+    background-color: #f7d7f2;
+    border-color: #fff;
+}
+.tbl_b_border td {
+    border-bottom-color: #ded6d4;
+}
+
+
+.tbl_bg01 td {
+    background-color: #fff0f9;
+    border-color: #fff;
+}
+.tbl_bg02 td {
+    background-color: #e1fbff;
+    border-color: #fff;
+}
+.tbl_bg03 td {
+    background-color: #f1ffe5;
+    border-color: #fff;
+}
+.tbl_bg04 td {
+    background-color: #f3f2ff;
+    border-color: #fff;
+}
+
+.txt.text_right {
+    margin-right: -10px;
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+    .price_links_a {
+        max-width: 280px;
+    }
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    
+    .lower_inner a.btn_link {
+        margin: 20px auto 0;
+    }
+    .lower_grey_bg {
+        padding: 20px;
+    }
+    
+    .price_links_a {
+        max-width: 205px;
+    }
+
+    .orthodontics_tbl_wrap .sp_scroll .price_tbl {
+        width: 1000px;
+    }
+    .orthodontics_tbl_wrap {
+        overflow-x: scroll;
+        position: relative;
+        z-index: 1;
+        display: block;
+    }
+    #orthodontics_scroll {
+        background: var(--color01);
+        color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+        text-align: center;
+        display: block;
+        margin-bottom: 20px;
+        padding: 5px 0;
+    }
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+    .implant_tbl th {
+        padding-inline: 15px;
+    }
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+    .sp_scroll .price_tbl {
+        width: max-content;
+        margin-inline: auto;
+    }
+
+    .price_thead td {
+        padding-block: 10px;
+    }
+
+    .price_tbl th {
+        padding-inline: 15px;
+    }
+
+    .orthodontics_tbl_wrap .sp_scroll .price_tbl {
+        width: 960px;
+    }
+
+    .price_tbl td, .price_tbl th {
+        padding-inline: 5px;
+    }
+
+    .price_thead td {
+        font-size: 18px;
+    }
+    .price_tbl tbody td {
+        font-size: 16px;
+    }
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .btn_link_wrap a.btn_link {
+        font-size: 16px;
+    }
+
+    .sp_tbl tr th,.sp_tbl tr td {
+        padding-inline: 3px;
+    }
+
+    .lower_grey_bg .txt {
+        line-height: 1.5;
+    }
+
+    .price_links_a {
+        max-width: 46%;
+    }
+    .price_links {
+        gap: 20px;
+    }
+    .price_links_p {
+        font-size: 16px;
+        height: 55px;
+    }
+
+}
+@media screen and (max-width: 374px) {
+
+}

@@ -1,0 +1,574 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 600;
+    text-align: justify;
+}
+
+.lower_flex01_item_ttl {
+    line-height: 1.6;
+}
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+.point_item {
+    margin-bottom: 40px;
+}
+
+#difference {
+    margin-bottom: 90px;
+}
+
+#difference .lower_ttl02 {
+    font-size: clamp(18px, 20 / 524 * 70vw, 24px);
+    margin-top: 40px;
+}
+
+.difference_border::before {
+    content: "";
+    border: solid 2px #9c918f;
+    position: absolute;
+    top: -10px;
+    left: -14px;
+    max-width: 340px;
+    width: 110%;
+    height: 100%;
+}
+.difference_border {
+    position: relative;
+    padding-bottom: 50px;
+}
+.difference_border::after {
+    content: "";
+    background: url(../common_new/img/arrow_down.png) no-repeat center;
+    width: 130px;
+    height: 90px;
+    margin: 0 auto;
+    position: absolute;
+    top: calc(100% - 12px);
+    right: 0;
+    left: 0;
+}
+
+a.comfort_link {
+    background-color: #abba89;
+    color: #fff;
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+    font-weight: 500;
+    width: 1000px;
+    max-width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 14px 10px;
+    display: block;
+    margin-bottom: 60px;
+    transition: 0.5s;
+    position: relative;
+}
+
+a.comfort_link:hover {
+    text-decoration: underline;
+    opacity: 0.9;
+}
+
+/* コンフォートシリーズ */
+
+#comfort_ttl span {
+    display: inline-block;
+    margin: 0 15px;
+    vertical-align: middle;
+}
+#comfort_ttl h3 {
+    font-size: clamp(20px, 20 / 524 * 70vw, 30px);
+    line-height: 1.5;
+}
+
+
+
+.comfort_type {
+    background-color: #cef4ff;
+    padding: 30px 40px 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 60px;
+    margin-bottom: 60px;
+}
+
+.comfort_type_item {
+    background-color: #ffffff;
+    border-radius: 20px;
+    max-width: 430px;
+    width: 100%;
+    position: relative;
+    min-height: 814px;
+    padding: 20px;
+}
+.comfort_type_item::after {
+    content: "";
+    background: url(../common_new/img/arrow_down_w.png) no-repeat center;
+    width: 130px;
+    height: 90px;
+    margin: 0 auto;
+    position: absolute;
+    top: calc(100% - 30px);
+    right: 0;
+    left: 0;
+}
+
+.comfort_type_item img {
+    margin: 20px auto 60px;
+}
+
+.comfort_type_p {
+    color: #786967;
+    font-size: clamp(18px, 20 / 524 * 70vw, 20px);
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+.comfort_type_p::before {
+    content: "○";
+    color: #11b3e1;
+    font-size: clamp(42px, 20 / 524 * 70vw, 50px);
+    margin-right: 18px;
+    text-shadow: 1px -1px #11b3e1,1px 1px #11b3e1;
+}
+
+.comfort_logo {
+    width: 100%;
+}
+.comfort_logo img {
+    margin: 100px auto 40px;
+}
+
+.comfort_size img {
+    margin: 0 auto;
+}
+.comfort_size {
+    max-width: 430px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.comfort_size_p {
+    background-color: #11b3e1;
+    border-radius: 50%;
+    font-family: "Noto Sans JP";
+    color: #fff;
+    text-align: center;
+    font-size: clamp(24px, 20 / 524 * 70vw, 30px);
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    margin: 0 auto 30px;
+}
+
+#comfort_connect {
+    background-color: #ffe5f0;
+}
+
+#comfort_connect .comfort_type_p::before {
+    color: #e993b8;
+    text-shadow: 1px -1px #e993b8, 1px 1px #e993b8;
+}
+
+#comfort_connect .comfort_size_p {
+    background-color: #e993b8;
+}
+
+
+
+
+#comfort_complete {
+    background-color: #f7d7f2;
+}
+
+#comfort_complete .comfort_type_p::before {
+    color: #b060a4;
+    text-shadow: 1px -1px #b060a4, 1px 1px #b060a4;
+}
+
+#comfort_complete .comfort_type_item img {
+    margin-bottom: 0;
+}
+#comfort_complete .comfort_type_item {
+    display: flex;
+    min-height: auto;
+    max-width: 920px;
+    width: 100%;
+}
+
+.comfort_complete_item {
+    max-width: 390px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+
+.point_ttl {
+    margin-bottom: 40px;
+}
+.point_item_txt {
+    padding-top: 0;
+}
+.point_item_txt .lower_flex01_item_ttl.txt {
+    line-height: 1.1;
+}
+.point_ttl_num {
+    max-width: 200px;
+}
+
+#maker .maker_p {
+    color: var(--color03);
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+    font-weight: 500;
+    border-bottom: solid 1px var(--color03);
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#maker .maker_p::after {
+    content: "";
+    border-style:solid;
+    border-width: 10px 14px 0 14px;
+    border-color: #95B74A transparent transparent transparent;
+    display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+    width:0;
+    height:0;
+}
+
+
+#maker .lower_grey_bg {
+    border-radius: 0;
+    padding: 13px 3px;
+}
+#maker .txt {
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+    text-align: center;
+}
+
+.denture_fukidashi_wrap {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 100px;
+}
+
+.denture_fukidashi_item {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 260px;
+    width: 47%;
+}
+
+.denture_fukidashi {
+    background-color: #ebebeb;
+    color: #786967;
+    font-size: clamp(16px, 20 / 524 * 70vw, 22px);
+    font-family: "Noto Serif JP";
+    font-weight: 600;
+    text-align: center;
+    padding: 24px 0;
+    position: relative;
+}
+
+.denture_fukidashi::after {
+    content: "";
+    border-style: solid;
+    border-width: 35px 0 0 37px;
+    border-color: transparent transparent transparent #ebebeb;
+    display: inline-block;
+    position: absolute;
+    right: 20px;
+    bottom: -9px;
+    transform: rotate(25deg);
+    width: 0;
+    height: 0;
+    z-index: -1;
+}
+
+.denture_fukidashi_right .denture_fukidashi::after {
+    right: unset;
+    left: 10px;
+    transform: rotate(245deg);
+}
+
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+
+    .comfort_type {
+        gap: 40px;
+        padding-inline: 20px;
+    }
+
+    .comfort_logo img {
+        margin: 40px auto 0px;
+    }
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    #difference {
+        margin-bottom: 0px;
+    }
+    .difference_border {
+        margin-bottom: 90px;
+        padding-bottom: 35px;
+    }
+    .difference_border::before {
+        width: 110%;
+    }
+    .difference_border::after {
+
+    }
+
+    .comfort_type {
+        gap: 20px;
+    }
+    .comfort_type_item {
+        width: 48%;
+    }
+    .comfort_size {
+        width: 48%;
+    }
+
+
+    .comfort_type_item img {
+        margin-bottom: 20px;
+    }
+
+    .merit_list {
+        font-size: 16px;
+        letter-spacing: 0;
+    }
+
+    .denture_fukidashi_wrap {
+        justify-content: space-around;
+        gap: 20px 0;
+    }
+    .denture_fukidashi_wrap img {
+        order: 2;
+    }
+    .denture_fukidashi_item {
+        gap: 30px;
+    }
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+    .merit_list.demerit {
+        min-height: auto;
+    }
+    .merit_list {
+        min-height: 145px;
+    }
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+    .lower_flex03_item {
+        padding: 10px;
+    }
+
+    .merit_list {
+        margin: 10px;
+    }
+
+    .comfort_logo img {
+        margin: 20px auto 0px;
+    }
+    .comfort_type {
+        gap: 40px 20px;
+        padding-block: 20px;
+    }
+    .comfort_logo {
+        order: 1;
+    }
+    .comfort_type_item {
+        order: 2;
+        min-height: auto;
+        flex-wrap: wrap;
+    }
+    .comfort_size {
+        order: 3;
+        margin-top: 40px;
+    }
+    .comfort_type_item + .comfort_type_item {
+        order: 4;
+    }
+    .comfort_size + .comfort_size {
+        order: 5;
+    }
+    .comfort_type_item {
+        width: 100%;
+    }
+    .comfort_size {
+        width: 100%;
+    }
+
+    .comfort_size_p {
+        margin-bottom: 10px;
+    }
+
+    #difference {
+        margin-bottom: 40px;
+    }
+    .difference_border .merit_list {
+        margin: 0;
+    }
+    #difference .lower_ttl02 {
+        margin-top: 20px;
+    }
+
+    .difference_border::before {
+        content: none;
+    }
+    .difference_border::after {
+        top: 100%;
+    }
+    .difference_border {
+        margin-bottom: 100px;
+        border: solid 2px #9c918f;
+        padding: 0 10px 20px;
+    }
+
+    .difference_border .lower_ttl02 {
+        margin: 10px 0;
+    }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+
+
+}
+@media screen and (max-width: 374px) {
+
+}

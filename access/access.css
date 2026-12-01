@@ -1,0 +1,173 @@
+@charset "utf-8";
+
+
+
+.access_flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 45px;
+    padding: 0 10px;
+    margin-bottom: 30px;
+}
+
+.access_block {
+    background-color: #fff;
+    font-size: clamp(16px, 20 / 524 * 100vw, 18px);
+    padding: 8px 0;
+    max-width: 280px;
+    text-align: center;
+    width: 100%;
+}
+
+.lower_border_box a.common_tel {
+    font-size: clamp(32px, 20 / 524 * 100vw, 46px);
+
+}
+
+.lower_grey_bg .txt {
+    text-align: center;
+}
+
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .lower_grey_bg .txt {
+        text-align: left;
+    }
+
+
+}
+@media screen and (max-width: 374px) {
+
+}

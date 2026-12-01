@@ -1,0 +1,264 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 500;
+    text-align: justify;
+}
+
+.lower_flex01_item_ttl {
+    line-height: 1.6;
+}
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+
+.implant_flow_inner {
+    max-width: 920px;
+    margin: 0 auto 30px;
+}
+
+.implant_flow_inner .lower_ttl02 {
+    max-width: 920px;
+    font-size: clamp(22px, 20 / 524 * 70vw, 26px);
+    letter-spacing: 1px;
+}
+
+.implant_flow_inner .lower_flex01_item_ttl + .txt {
+    color: #3e3e3e;
+}
+
+.implant_flow_flex {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.implant_flow_flex img {
+    margin: 0 auto;
+}
+
+.implant_flow_txt {
+    max-width: 561px;
+}
+.implant_flow_txt .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.lower_flex02_txt .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.implant_point .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.implant_flow_step {
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+
+.implant_flow_block {
+    background-color: #786967;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 500;
+    padding: 7px 15px;
+}
+.implant_flow_block2 {
+    color: var(--color01);
+    background-color: #edeae9;
+}
+
+.implant_flow_chain::before {
+    content: "";
+    background-color: #786967;
+    width: 4px;
+    height: 4px;
+    position: absolute;
+    top: 4px;
+    right: 0;
+    left: 0;
+    margin: auto;
+}
+.implant_flow_chain::after {
+    content: "";
+    background-color: #786967;
+    width: 4px;
+    height: 4px;
+    position: absolute;
+    bottom: 4px;
+    right: 0;
+    left: 0;
+    margin: auto;
+}
+.implant_flow_chain {
+    height: 20px;
+    position: relative;
+}
+
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    
+    .lower_inner a.btn_link {
+        margin: 20px auto 0;
+    }
+    .lower_grey_bg {
+        padding: 20px;
+    }
+
+    .implant_flow_flex {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .implant_flow_txt {
+        /* order: 2; */
+    }
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+
+
+}
+@media screen and (max-width: 374px) {
+
+}

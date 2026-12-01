@@ -1,0 +1,318 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*タイトル*/
+#wrapper .txt {
+  text-align: left;
+}
+
+/*--------------------------------
+section01
+--------------------------------*/
+/*画像*/
+#wrapper #sec01 .cont:first-child .pic {
+  line-height: 2;
+  text-align: left;
+}
+#wrapper #sec01 .cont:first-child .pic img {
+  display: inline-block;
+}
+
+#wrapper #sec01 .cont:first-child .pic img:nth-of-type(2) {
+  margin-left: 6px;
+}
+
+/*--------------------------------
+section02
+--------------------------------*/
+#wrapper #sec02 {
+}
+
+/*--------------------------------
+section03
+--------------------------------*/
+/*定義リスト*/
+#wrapper #sec03 dl.txt dt {
+  position: relative;
+  margin-bottom: 10px;
+  padding: 2px 0 2px 1.5em;
+  border-radius: 2px;
+  background-color: #f8b62b;
+  color: #fff;
+  font-weight: bold;
+}
+#wrapper #sec03 dl.txt dt::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+#wrapper #sec03 dl.txt dd {
+}
+
+/*--------------------------------
+section04
+--------------------------------*/
+/*ボックス*/
+#wrapper #sec04 .box_type02.lazyloaded {
+  background-image: url(./img/sec04_bg01.png), url(../common/img/bg06.png);
+  background-repeat: no-repeat, repeat;
+  text-align: left;
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    display: inline-block;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01.png?2) #93cad4 no-repeat center center;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 {
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec01 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec01 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 40px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec02 .flexbox .col {
+    margin-bottom: 20px;
+    flex-basis: 32%;
+  }
+  #wrapper #sec02 .flexbox .col:nth-last-child(-n + 3) {
+    margin-bottom: 0;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec03 .flexbox .col {
+    margin-bottom: 20px;
+  }
+  #wrapper #sec03 .flexbox .col:nth-last-child(-n + 2) {
+    margin-bottom: 0;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec04 .flexbox .col:first-child {
+    flex-basis: 64%;
+  }
+  #wrapper #sec04 .flexbox .col:last-child {
+    flex-basis: 34%;
+  }
+
+  /*ボックス*/
+  #wrapper #sec04 .box_type02.lazyloaded {
+    padding-right: 45%;
+    background-position: right top, left top;
+    background-size: 385px, 4px;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    margin: 0 auto;
+  }
+
+  /*テーブル03*/
+  #wrapper .table_type03 > table thead th {
+    display: none;
+  }
+  #wrapper .table_type03 > table tbody tr {
+    display: block;
+    margin-bottom: 40px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+  #wrapper .table_type03 > table tbody th,
+  #wrapper .table_type03 > table tbody td {
+    display: block;
+  }
+  #wrapper .table_type03 > table tbody th {
+    border-bottom: 1px dashed #ebedf0;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01_sp.png?2) #93cad4 no-repeat center
+      center;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 {
+    background-position: right -50px bottom -100px;
+    background-size: 35%;
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 90%;
+  }
+
+  /*画像*/
+  #wrapper #sec01 .cont:first-child .pic {
+    text-align: center;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 40px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 40px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 90%;
+  }
+
+  /*ボックス*/
+  #wrapper #sec04 .box_type02.lazyloaded {
+    padding-bottom: 280px;
+    background-position: right bottom, left top;
+    background-size: 385px, 4px;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    background-size: cover;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 .cont:first-child .pic img:nth-of-type(1) {
+    display: block;
+    margin-bottom: 10px;
+  }
+  #wrapper #sec01 .cont:first-child .pic img:nth-of-type(2) {
+    margin-left: 0;
+  }
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  /*ボックス*/
+  #wrapper #sec04 .box_type02.lazyloaded {
+    background-size: contain, 4px;
+  }
+}

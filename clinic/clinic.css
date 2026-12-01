@@ -1,0 +1,444 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 600;
+    text-align: justify;
+}
+
+.lower_flex01_item_ttl {
+    line-height: 1.6;
+}
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+
+
+.point_ttl {
+    margin-bottom: 40px;
+}
+.point_item {
+    margin-bottom: 40px;
+}
+.point_item_txt {
+    padding-top: 0;
+}
+.point_item_txt .lower_flex01_item_ttl.txt {
+    line-height: 1.1;
+}
+.point_ttl_num {
+    max-width: 200px;
+}
+
+
+#doctor .lower_flex01_item {
+    max-width: 555px;
+}
+
+.doctor_name {
+    text-align: left;
+    max-width: 100%;
+}
+
+.doctor_name h3 {
+    font-size: clamp(20px, 20 / 524* 70vw, 24px);
+}
+.doctor_name em {
+    font-size: clamp(22px, 20 / 524* 70vw, 30px);
+    display: inline-block;
+    margin-left: 30px;
+    margin-right: 40px;
+}
+.doctor_name span {
+    color: #abba89;
+    font-size: clamp(18px, 20 / 524* 70vw, 22px);
+    font-weight: 300;
+}
+
+.doctor_ttl {
+    color: #95b74a;
+    font-size: clamp(18px, 20 / 524* 70vw, 22px);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+
+.doctor_list {
+}
+
+
+.doctor_list li {
+    width: fit-content;
+    position: relative;
+    display: flex;
+    /* max-width: 456px; */
+    letter-spacing: 0px;
+    text-align: left;
+    color: #3e3e3e;
+    font-weight: 500;
+}
+.doctor_list li::before {
+    content: "・";
+}
+
+
+#doctor02 .affiliation_list li:nth-of-type(2n-1) {
+    max-width: 170px;
+}
+.affiliation_list .doctor_list li:nth-of-type(2n-1) {
+    max-width: 266px;
+    width: 100%;
+}
+.affiliation_list .doctor_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 50px;
+}
+
+.doctor_greeting {
+    border: solid 3px #f4f4f4;
+    padding: 30px 35px;
+}
+.doctor_greeting_ttl {
+    background-color: #f4f4f4;
+    color: #786967;
+    font-size: clamp(20px, 20 / 524* 70vw, 24px);
+    font-weight: 500;
+    line-height: 1;
+    padding: 12px 0;
+    text-align: center;
+    max-width: 920px;
+    margin: 0 auto 25px;
+}
+
+
+/* concept */
+#concept_pic {
+    margin-bottom: 125px;
+}
+
+.concept_txt {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    color: #786967;
+    font-size: clamp(17px, 20 / 524* 70vw, 24px);
+    font-weight: 500;
+    text-align: center;
+    text-shadow: 0 0 10px #fff,0 0 10px #fff,0 0 10px #fff;
+    line-height: 1.75;
+    padding: 10px 0;
+    position: relative;
+    margin: 0 auto;
+    width: fit-content;
+    z-index: 1;
+}
+.concept_txt em {
+    color: #95b74a;
+
+}
+.concept_txt span {
+    font-size: clamp(20px, 20 / 524* 70vw, 28px);
+    border-bottom: solid 1px #95b74a;
+}
+
+.concept_pic01 {
+    position: absolute;
+    left: -10px;
+    bottom: -45px;
+}
+.concept_pic02 {
+    position: absolute;
+    right: 20px;
+    top: -20px;
+}
+.concept_pic03 {
+    position: absolute;
+    right: 145px;
+    bottom: -45px;
+}
+
+
+.concept_num {
+    /* list-style: decimal;
+    list-style-position: inside; */
+    max-width: 880px;
+    margin: 20px auto;
+}
+
+.concept_num li {
+    color: #786967;
+    font-size: clamp(20px, 20 / 524* 70vw, 24px);
+    text-align: left;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    position: relative;
+    /* letter-spacing: 0.3px; */
+    /* text-indent: -1.2em;
+    padding-left: 1.2em; */
+    line-height: 1.1;
+    display: flex;
+    gap: 8px;
+}
+.concept_num li::after {
+    content: "";
+    background-position: bottom;
+    background-image: repeating-linear-gradient(270deg, #786967, #786966 2px, transparent 2px, transparent 8px);
+    background-repeat: no-repeat;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+}
+
+/* clinic */
+#clinic .lower_ttl02 {
+    font-size: clamp(24px, 20 / 524* 70vw, 30px);
+    font-weight: 500;
+    text-align: left;
+    letter-spacing: 1px;
+}
+#clinic .lower_flex01 {
+    align-items: center;
+}
+
+.clinic_item01 {
+    margin: 0 auto 40px;
+    max-width: 840px;
+}
+.clinic_item02 {
+    position: relative;
+    margin-bottom: 40px;
+}
+.clinic_item02 img:nth-of-type(2) {
+    margin-top: -90px;
+    margin-left: auto;
+}
+
+#clinic_pic07_wrap.clinic_item02 img:nth-of-type(2) {
+    margin-top: -70px;
+    width: 540px;
+    height: 380px;
+}
+
+.clinic_pic07 {
+    position: absolute;
+    left: 0;
+    bottom: -30px;
+}
+
+#clinic_pic07_wrap {
+    margin-bottom: 80px;
+}
+
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    .concept_pic01 {
+        bottom: -105px;
+    }
+    .concept_pic02 {
+        top: -45px;
+    }
+    .concept_pic03 {
+        right: 0;
+    }
+
+
+    #concept_pic {
+        padding: 40px 20px;
+    }
+
+    .lower_flex01_item:has(> img ) {
+        order: -1;
+    }
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+    .lower_flex03_item {
+        padding: 10px;
+    }
+
+    .clinic_item01 {
+        margin-bottom: 20px!important;
+    }
+
+    #clinic .clinic_item02 img:nth-of-type(2) {
+        margin: 20px auto;
+        width: auto;
+        height: auto;
+    }
+
+    #clinic .clinic_item02 img:nth-of-type(3) {
+        position: relative;
+        bottom: 0;
+        margin: 20px auto;
+    }
+
+    #concept_pic {
+        padding: 120px 15px;
+    }
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .lower_border_box {
+        padding: 25px 20px 25px;
+    }
+
+    .doctor_name em {
+        margin: 0px 10px;
+    }
+    .doctor_name span {
+        display: block;
+        padding-top: 5px;
+    }
+
+    .doctor_greeting {
+        padding: 20px;
+    }
+
+    .concept_txt {
+        /* border-radius: 0%; */
+    }
+
+    .concept_pic03 {
+        right: 2%;
+        bottom: 30px;
+    }
+
+    .point_item_flex {
+        padding-top: 0;
+    }
+
+}
+@media screen and (max-width: 374px) {
+    .point_item {
+        padding-inline: 20px;
+    }
+}

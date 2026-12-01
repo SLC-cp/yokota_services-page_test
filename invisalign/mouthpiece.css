@@ -1,0 +1,341 @@
+@charset "utf-8";
+.txt {
+    line-height: 2;
+    font-weight: 500;
+    text-align: justify;
+    word-break: break-word;
+}
+
+.point_item_txt {
+    padding-top: 0px;
+}
+
+.lower_grey_bg {
+    padding-bottom: 25px;
+}
+
+.lower_ttl04 {
+    font-size: clamp(22px, 20 / 524* 70vw, 32px);
+}
+
+.btn_link_wrap a.btn_link::after {
+    width: 86%;
+}
+
+.point_border {
+    margin: 40px 0;
+}
+
+
+#unapproved .txt {
+    margin-bottom: 20px;
+}
+#unapproved .lower_flex01_item_ttl {
+    font-size: clamp(18px, 20 / 524 * 70vw, 22px);
+}
+
+#flow_ttl span {
+    font-size: clamp(19px, 20 / 524 * 70vw, 24px);
+}
+
+#merits .lower_ttl02 {
+    font-size: clamp(18px, 20 / 524 * 70vw, 24px);
+}
+#merits .lower_flex01_item {
+    width: 100%;
+}
+
+.mouthpiece_flow_inner {
+    max-width: 920px;
+    margin: 0 auto 0px;
+}
+
+.mouthpiece_flow_inner .lower_ttl02 {
+    max-width: 920px;
+    font-size: clamp(22px, 20 / 524 * 70vw, 26px);
+    letter-spacing: 1px;
+    text-align: left;
+}
+
+.mouthpiece_flow_inner .lower_flex01_item_ttl + .txt {
+    color: #3e3e3e;
+}
+
+.mouthpiece_flow_flex {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.mouthpiece_flow_flex img {
+    margin: 0 auto;
+}
+
+.mouthpiece_flow_txt {
+    max-width: 561px;
+}
+.mouthpiece_flow_txt .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.lower_flex02_txt .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.mouthpiece_point .btn_link {
+    margin-right: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.mouthpiece_flow_step {
+    max-width: 600px;
+    margin: 20px auto 0;
+}
+
+.mouthpiece_flow_block {
+    background-color: #786967;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 500;
+    padding: 7px 15px;
+}
+.mouthpiece_flow_block2 {
+    color: var(--color01);
+    background-color: #edeae9;
+}
+
+.mouthpiece_flow_chain::before {
+    content: "";
+    background-color: #786967;
+    width: 4px;
+    height: 4px;
+    position: absolute;
+    top: 4px;
+    right: 0;
+    left: 0;
+    margin: auto;
+}
+.mouthpiece_flow_chain::after {
+    content: "";
+    background-color: #786967;
+    width: 4px;
+    height: 4px;
+    position: absolute;
+    bottom: 4px;
+    right: 0;
+    left: 0;
+    margin: auto;
+}
+.mouthpiece_flow_chain {
+    height: 20px;
+    position: relative;
+}
+
+.mouthpiece_flow .services_flow_block2 {
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: -22px;
+    margin: 0 auto;
+    max-width: 680px;
+    width: 95%;
+}
+
+.mouthpiece_risk .check_list li {
+    width: 50%;
+    /* max-width: fit-content; */
+    letter-spacing: 0;
+    gap: 15px;
+}
+.mouthpiece_risk .lower_ttl02 {
+    margin-bottom: 20px;
+    font-size: clamp(18px, 20 / 524* 70vw, 20px);
+}
+.mouthpiece_risk .check_list {
+    justify-content: flex-start;
+    gap: 5px 0px;
+}
+
+.mouthpiece_flow .lower_border_box {
+    margin-bottom: 0;
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    
+    .lower_inner a.btn_link {
+        margin: 20px auto 0;
+    }
+    .lower_grey_bg {
+        padding: 20px;
+    }
+
+    .mouthpiece_flow_flex {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .mouthpiece_flow_txt {
+        /* order: 2; */
+        max-width: fit-content;
+    }
+
+    .mouthpiece_flow_inner .lower_ttl02 {
+        margin-bottom: 10px;
+    }
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .mouthpiece_risk .check_list li {
+        width: 100%;
+    }
+    .mouthpiece_risk .check_list {
+        margin-bottom: 20px;
+        gap: 4px;
+        line-height: 2.2;
+    }
+
+    .mouthpiece_flow .services_flow_block2 {
+        position: relative;
+        bottom: 0;
+        width: 100%;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+}
+@media screen and (max-width: 374px) {
+
+}

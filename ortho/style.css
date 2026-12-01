@@ -1,0 +1,654 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*タイトル*/
+#wrapper .txt {
+  text-align: left;
+}
+
+/*テーブル03*/
+#wrapper .table_type03 > table {
+  width: 100%;
+}
+#wrapper .table_type03 > table th,
+#wrapper .table_type03 > table td {
+  vertical-align: middle;
+}
+#wrapper .table_type03 > table thead th {
+font-size:14px;
+  padding: 16px 2%;
+  background-color: #f9c65d;
+  font-weight:bold;
+    text-shadow:1px 1px 0 #FFF, -1px -1px 0 #FFF,
+              -1px 1px 0 #FFF, 1px -1px 0 #FFF,
+              0px 1px 0 #FFF,  0-1px 0 #FFF,
+              -1px 0 0 #FFF, 1px 0 0 #FFF;
+}
+#wrapper .table_type03 > table thead th p.ttl{
+  font-size:18px;
+  letter-spacing:0.1em;
+}
+#wrapper .table_type03 > table tbody th,
+#wrapper .table_type03 > table tbody td {
+  padding: 16px 2%;
+}
+#wrapper .table_type03 > table tbody th{
+  background-color: #ddf7eb!important;
+}
+#wrapper .table_type03 > table tbody tr.age3_6{
+  background:#f7afd9;
+  border-bottom:1px solid #fff;
+}
+#wrapper .table_type03 > table tbody tr.age6_10{
+  background:#8cedfb;
+  border-bottom:1px solid #fff;
+}
+#wrapper .table_type03 > table tbody tr.age7_10{
+  background:#c3fb93;
+  border-bottom:1px solid #fff;
+}
+#wrapper .table_type03 > table tbody tr.age12{
+  background:#cbc7fb;
+  border-bottom:1px solid #fff;
+}
+/*--------------------------------
+section01
+--------------------------------*/
+/*画像*/
+#wrapper #sec01 .cont:first-child .pic {
+  line-height: 2.0;
+  text-align: left;
+}
+#wrapper #sec01 .cont:first-child .pic img {
+  display: inline-block;
+}
+#wrapper #sec01 .cont:first-child .pic img:nth-of-type(2) {
+  margin-left: 6px;
+}
+/*--------------------------------
+section02
+--------------------------------*/
+/*文字装飾*/
+#wrapper #sec02 .ttl_type01 > span {
+  margin-left: 10px;
+}
+
+/*--------------------------------
+section03
+--------------------------------*/
+/*ボックス*/
+#wrapper #sec03 .box {
+  background: url(./img/sec03_bg01.png) no-repeat center center/120px;
+}
+#wrapper #sec03 .box::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+#wrapper #sec03 .box > div {
+  margin-bottom: 10px;
+}
+
+/*定義リスト*/
+#wrapper #sec03 dl.txt {
+}
+#wrapper #sec03 dl.txt dt {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  color: #95b74a;
+  /*font-size: 15px;*/
+  font-weight: bold;
+  background: url(./img/sec03_ttl_bg01.png) no-repeat left center/16px;
+}
+#wrapper #sec03 dl.txt dd {
+}
+
+/*--------------------------------
+section04
+--------------------------------*/
+/*文字装飾*/
+#wrapper #sec04 .ttl_type01 > span {
+  margin-left: 10px;
+}
+
+/*--------------------------------
+section05
+--------------------------------*/
+/*文字装飾*/
+#wrapper #sec05 .ttl_type01 > span {
+  margin-left: 10px;
+}
+
+/*--------------------------------
+section07
+--------------------------------*/
+#wrapper #sec07 .table_type03 > table th[rowspan="8"] {
+  background-color: #fff7d7;
+}
+#wrapper #sec07 .table_type03 > table th[rowspan="4"] {
+  background-color: #fff7d7;
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    display: inline-block;
+  }
+
+  /*テーブル03*/
+  #wrapper .table_type03 > table {
+  border: 0.5px solid #b9b9b9!important;
+}
+  #wrapper .table_type03 > table thead th {
+    border-bottom: 0.5px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table thead th:first-child {
+    /* border-left: 1px solid #f8f4e3; */
+  }
+  #wrapper .table_type03 > table thead th:last-child {
+    /* border-right: 1px solid #f8f4e3; */
+  }
+  #wrapper .table_type03 > table tbody tr {
+    border-bottom: 1px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table tbody tr.table_box_last{
+     border-bottom:none;
+  }
+  #wrapper .table_type03 > table tbody tr.table_box_first{
+    border-top: 1px dotted #b9b9b9!important;
+  }
+  #wrapper .table_type03 > table tbody th{
+    border-right: 0.5px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table tbody th,
+  #wrapper .table_type03 > table tbody td {
+    background-color: rgba(255, 255, 255, 0.7);
+  }
+  #wrapper .table_type03 > table tbody td {
+    border-right: 1px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table tbody tr.age3_6 td,
+    #wrapper .table_type03 > table tbody tr.age6_10 td,
+    #wrapper .table_type03 > table tbody tr.age7_10 td,
+    #wrapper .table_type03 > table tbody tr.age12 td{
+  border-right:1px solid #fff;
+  }
+  #wrapper .table_type03 > table tbody td:last-child,
+    #wrapper .table_type03 > table tbody tr.age3_6 td:last-child,
+    #wrapper .table_type03 > table tbody tr.age6_10 td:last-child,
+    #wrapper .table_type03 > table tbody tr.age7_10 td:last-child,
+    #wrapper .table_type03 > table tbody tr.age12 td:last-child{
+    border:none;
+  }
+  #wrapper .table_type03 > table thead th:last-child {
+    padding:16px 1% 10px;
+    line-height:1.1em;
+}
+  #wrapper .table_type03 > table thead th span {
+    font-size:12px;
+}
+
+
+  #wrapper .table_type03 > table tbody th{
+    width:5%;
+    color:#5aaeb1;
+    font-weight:bold;
+    text-align: center;
+    padding: 16px 1%!important;;
+  }
+  #wrapper .table_type03 > table tbody th p.ttl{
+    writing-mode: vertical-rl;
+    display: inline-block;
+  }
+  #wrapper .table_type03 > table tbody td:nth-of-type(1) {
+    width:15%;
+  }
+  #wrapper .table_type03 > table tbody td.w_38{
+    width:38%;
+  }
+  #wrapper .table_type03 > table tbody td.w_38 p{
+    text-align:left!important;
+  }
+  #wrapper .table_type03 > table tbody td.price {
+    width:16.5%;
+  }
+  #wrapper .table_type03 > table tbody td.half {
+    width:30%;
+  }
+  #wrapper .table_type03 > table tbody td.unit {
+    width:10%;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01.png?2) #bebcb2 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec01 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec01 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 40px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec02 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec02 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 960px;
+  }
+
+  /*ボックス*/
+  #wrapper #sec03 .box > div {
+    width: 43%;
+  }
+  #wrapper #sec03 .box > div:nth-of-type(4) .box_type06 {
+    padding-bottom: 60px;
+  }
+  #wrapper #sec03 .box .left_col {
+    float: left;
+  }
+  #wrapper #sec03 .box .right_col {
+    float: right;
+  }
+
+  /*ボックス*/
+  #wrapper #sec03 .box_type06 {
+    position: relative;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 40px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec04 .flexbox .col:first-child {
+    flex-basis: 59%;
+  }
+  #wrapper #sec04 .flexbox .col:last-child {
+    flex-basis: 39%;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05 {
+    padding-top: 40px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec05 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec05 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  #wrapper #sec06 {
+    padding-top: 40px;
+  }
+  #wrapper #sec06 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec06 .flexbox .col:first-child {
+    flex-basis: 69%;
+  }
+  #wrapper #sec06 .flexbox .col:last-child {
+    flex-basis: 29%;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07 {
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec07 > .inner {
+    max-width: 960px;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    margin: 0 auto;
+  }
+
+  /*テーブル03*/
+  #wrapper .table_type03 > table {
+    border: 1px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table thead th {
+    display: none;
+  }
+
+  #wrapper .table_type03 > table tbody tr {
+    display: block;
+    /* margin-bottom: 40px; */
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid #ebedf0;
+  }
+  #wrapper .table_type03 > table tbody td.w_38{
+    font-weight:bold;
+  }
+  #wrapper .table_type03 > table tbody tr.age3_6,
+  #wrapper .table_type03 > table tbody tr.age6_10,
+  #wrapper .table_type03 > table tbody tr.age7_10,
+  #wrapper .table_type03 > table tbody tr.age12{
+    border:none;
+  }
+  #wrapper .table_type03 > table tbody tr.age3_6 td.age,
+  #wrapper .table_type03 > table tbody tr.age6_10 td.age,
+  #wrapper .table_type03 > table tbody tr.age7_10 td.age,
+  #wrapper .table_type03 > table tbody tr.age12 td.age{
+    font-weight:bold;
+    background-color: rgba(255, 255, 255, 0.6)!important;
+  }
+  #wrapper .table_type03 > table tbody tr.age3_6 td.age p,
+  #wrapper .table_type03 > table tbody tr.age6_10 td.age p,
+  #wrapper .table_type03 > table tbody tr.age7_10 td.age p,
+  #wrapper .table_type03 > table tbody tr.age12 td.age p{
+    text-align:center!important;
+  }
+  #wrapper .table_type03 > table tbody tr:last-child {
+    margin-bottom: 0;
+  }
+  #wrapper .table_type03 > table tbody th,
+  #wrapper .table_type03 > table tbody td {
+    background-color: rgba(255, 255, 255, 0.8);
+    display: block;
+    padding:10px 2%;
+  }
+  #wrapper .table_type03 > table tbody td.price02 {
+    width:80%;
+    padding-right:0;
+    display:inline-block;
+  }
+  #wrapper .table_type03 > table tbody td.unit {
+    width:20%;
+    display:inline-block;
+    padding-left:0;
+    float:right;
+  }
+  #wrapper .table_type03 > table tbody th {
+    border-bottom: 1px dashed #ebedf0;
+    color:#5aaeb1;
+      font-weight:bold;
+    font-size:18px;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01_sp.png?2) #bebcb2 no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 {
+    background-position: right -50px bottom -100px;
+    background-size: 35%;
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 90%;
+  }
+
+  /*画像*/
+  #wrapper #sec01 .cont:first-child .pic {
+    text-align: center;
+  }
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 40px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 90%;
+  }
+
+  /*ボックス*/
+  #wrapper #sec03 .box {
+    background-position: left center;
+    background-size: contain;
+  }
+  #wrapper #sec03 .box > div {
+    margin-left: auto;
+    width: 60%;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 40px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05 {
+    padding-top: 40px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  #wrapper #sec06 {
+    padding-top: 40px;
+  }
+  #wrapper #sec06 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07 {
+    padding-top: 40px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec07 > .inner {
+    max-width: 90%;
+  }
+
+  /*テーブル*/
+  #wrapper #sec07 .table_type03 > table th[rowspan="8"],
+  #wrapper #sec07 .table_type03 > table th[rowspan="4"] {
+    display: block;
+    border-bottom: 1px solid #ebedf0;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    background-size: cover;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 .cont:first-child .pic img:nth-of-type(2) {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec02 .ttl_type01 > span {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec03 .ttl_type01 > span {
+    margin-left: 0;
+  }
+
+  /*ボックス*/
+  #wrapper #sec03 .box {
+    background-position: center center;
+  }
+  #wrapper #sec03 .box > div {
+    width: 100%;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec04 .ttl_type01 > span {
+    margin-left: 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

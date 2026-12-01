@@ -1,0 +1,658 @@
+@charset "utf-8";
+
+/*================================
+
+　ここから全サイズ適用
+
+================================*/
+/*--------------------------------
+共通
+--------------------------------*/
+/*テキスト*/
+#wrapper .txt {
+  text-align: left;
+}
+
+/*--------------------------------
+section02
+--------------------------------*/
+#wrapper #sec02 {
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*タイトル*/
+#wrapper #sec02 .ttl_type02 > span {
+  position: relative;
+}
+#wrapper #sec02 .ttl_type02 > span::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*--------------------------------
+section03
+--------------------------------*/
+#wrapper #sec03 {
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*--------------------------------
+section04
+--------------------------------*/
+#wrapper #sec04.lazyloaded {
+  background-image: url(../common/img/bg03_right.png);
+  background-repeat: no-repeat;
+}
+
+/*背景画像*/
+#wrapper #sec04 .cont:first-child {
+  background-image: url(./img/sec04_bg01.png), url(./img/sec04_bg02.png),
+    url(./img/sec04_bg03.png);
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: left bottom, right 10% top 40px, right top 155px;
+  background-size: 155px, 117px, 140px;
+  padding-bottom: 40px;
+}
+
+/*画像*/
+#wrapper #sec04 .cont:first-child .pic {
+  padding-left: 18%;
+  padding-right: 18%;
+  line-height: 2;
+  text-align: left;
+}
+#wrapper #sec04 .cont:first-child .pic img {
+  display: inline-block;
+}
+#wrapper #sec04 .cont:first-child .pic img:nth-of-type(2) {
+  margin-left: 6px;
+}
+
+/*--------------------------------
+section05
+--------------------------------*/
+#wrapper #sec05 {
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*リンクボタン*/
+#wrapper #sec05 .cont:nth-of-type(2n) .linkbtn01.lazyloaded:first-child {
+  margin-right: 10px;
+}
+
+/*タイトル*/
+#wrapper #sec05 .ttl_type02 > span {
+  position: relative;
+}
+#wrapper #sec05 .ttl_type02 > span::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(248, 182, 43, 0.1);
+}
+
+/*定義リスト*/
+#wrapper #sec05 dl.txt dt {
+  margin-bottom: 10px;
+  padding: 8px 3%;
+  background-color: #fff1b7;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/*--------------------------------
+section06
+--------------------------------*/
+/*bxslider*/
+#wrapper #sec06 #clinic_visual {
+  overflow: hidden;
+  margin: 0 auto;
+}
+#wrapper #sec06 #clinic_visual .top_slider li {
+  position: relative;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+#wrapper #sec06 #clinic_visual .top_slider li > span {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: block;
+  width: 100%;
+  padding: 8px 3%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  text-align: center;
+}
+
+/*--------------------------------
+section07
+--------------------------------*/
+#wrapper #sec07.lazyloaded {
+  background-image: url(../common/img/bg03_right.png);
+  background-repeat: no-repeat;
+}
+
+/*================================
+
+　ここからPC・TABLET適用
+
+================================*/
+@media (min-width: 897px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    display: inline-block;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01.png?2) #ecedeb no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 {
+    padding-bottom: 40px;
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 80px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 960px;
+  }
+
+  /*文字装飾*/
+  #wrapper #sec02 .ttl_type01 > span {
+    margin-left: 10px;
+  }
+
+  /*リスト*/
+  #wrapper #sec02 .cont:nth-of-type(2) .list_type01 {
+    text-align: left;
+  }
+  #wrapper #sec02 .cont:nth-of-type(2) .list_type01 li {
+    display: inline-block;
+    width: 49%;
+  }
+  #wrapper
+    #sec02
+    .cont:nth-of-type(2)
+    .list_type01
+    li:nth-last-of-type(-n + 2) {
+    margin-bottom: 0;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec02 .flexbox .col:first-child {
+    flex-basis: 21%;
+  }
+  #wrapper #sec02 .flexbox .col:last-child {
+    flex-basis: 77%;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 960px;
+  }
+
+  /*文字装飾*/
+  #wrapper #sec03 .ttl_type01 > span {
+    margin-left: 10px;
+  }
+
+  /*リスト*/
+  #wrapper #sec03 .cont:nth-of-type(3) .list_type01 {
+    text-align: left;
+  }
+  #wrapper #sec03 .cont:nth-of-type(3) .list_type01 li {
+    display: inline-block;
+    width: 49%;
+  }
+  #wrapper
+    #sec03
+    .cont:nth-of-type(3)
+    .list_type01
+    li:nth-last-of-type(-n + 2) {
+    margin-bottom: 0;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec03 .flexbox .col:first-child {
+    flex-basis: 21%;
+  }
+  #wrapper #sec03 .flexbox .col:last-child {
+    flex-basis: 77%;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 960px;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec05 .flexbox .col:first-child {
+    flex-basis: 21%;
+  }
+  #wrapper #sec05 .flexbox .col:last-child {
+    flex-basis: 77%;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  #wrapper #sec06 {
+    padding-top: 80px;
+  }
+  #wrapper #sec06 > .inner {
+    max-width: 960px;
+  }
+
+  /*bxslider*/
+  #wrapper #sec06 #clinic_visual {
+    width: 646px;
+  }
+  #wrapper #sec06 #clinic_visual .top_slider li {
+    height: 401px;
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide01.lazyloaded {
+    background-image: url(./img/sec06_pic01_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide02.lazyloaded {
+    background-image: url(./img/sec06_pic02_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide03.lazyloaded {
+    background-image: url(./img/sec06_pic03_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide04.lazyloaded {
+    background-image: url(./img/sec06_pic04_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide05.lazyloaded {
+    background-image: url(./img/sec06_pic05_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide06.lazyloaded {
+    background-image: url(./img/sec06_pic06_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide07.lazyloaded {
+    background-image: url(./img/sec06_pic07_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide08.lazyloaded {
+    background-image: url(./img/sec06_pic08_main.jpg?2);
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07 {
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+  #wrapper #sec07 > .inner {
+    max-width: 960px;
+  }
+
+  /*flexbox - 子要素*/
+  #wrapper #sec07 .flexbox .col:nth-child(n + 3) {
+    margin-top: 20px;
+  }
+}
+
+/*================================
+
+　ここからTABLET適用
+
+================================*/
+@media (max-width: 1366px) and (min-width: 897px) {
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04.lazyloaded {
+    background-position: right -50px bottom -100px;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    background-position: right -50px bottom -100px;
+  }
+}
+
+/*================================
+
+　ここからPC適用
+
+================================*/
+@media (min-width: 1367px) {
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04.lazyloaded {
+    background-position: right 15% bottom -100px;
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    background-position: right 15% bottom -100px;
+  }
+}
+
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media (max-width: 896px) {
+  /*--------------------------------
+  共通
+  --------------------------------*/
+  /*画像*/
+  #wrapper img {
+    margin: 0 auto;
+  }
+
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    height: 200px;
+    padding-top: 80px;
+    background: url(./img/page_ttl_bg01_sp.png?2) #ecedeb no-repeat center top;
+  }
+
+  /*--------------------------------
+  section01
+  --------------------------------*/
+  #wrapper #sec01 {
+    padding-bottom: 50px;
+  }
+  #wrapper #sec01 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  #wrapper #sec02 {
+    padding-top: 50px;
+  }
+  #wrapper #sec02 > .inner {
+    max-width: 90%;
+  }
+
+  /*文字装飾*/
+  #wrapper #sec02 .ttl_type01 > span {
+    margin-left: 10px;
+  }
+
+  /*ページ内リンク時の位置調整のため、見えない高さを入れています*/
+  #wrapper #sec02 #sec02_01::before {
+    content: "";
+    display: block;
+    height: 500px;
+    margin-top: -500px;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  #wrapper #sec03 {
+    padding-top: 40px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec03 > .inner {
+    max-width: 90%;
+  }
+
+  /*文字装飾*/
+  #wrapper #sec03 .ttl_type01 > span {
+    margin-left: 10px;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-position: right -50px bottom -100px;
+    background-size: 35%;
+  }
+  #wrapper #sec04 > .inner {
+    max-width: 90%;
+  }
+
+  /*画像*/
+  #wrapper #sec04 .cont:first-child .pic {
+    text-align: center;
+  }
+  #wrapper #sec04 .cont:first-child .pic img:nth-of-type(2) {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  #wrapper #sec05 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  #wrapper #sec05 > .inner {
+    max-width: 90%;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  #wrapper #sec06 {
+    padding-top: 50px;
+  }
+  #wrapper #sec06 > .inner {
+    max-width: 90%;
+  }
+
+  /*bxslider*/
+  #wrapper #sec06 #clinic_visual {
+    width: 100%;
+    max-width: 646px;
+  }
+  #wrapper #sec06 #clinic_visual .top_slider li {
+    height: 401px;
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide01.lazyloaded {
+    background-image: url(./img/sec06_pic01_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide02.lazyloaded {
+    background-image: url(./img/sec06_pic02_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide03.lazyloaded {
+    background-image: url(./img/sec06_pic03_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide04.lazyloaded {
+    background-image: url(./img/sec06_pic04_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide05.lazyloaded {
+    background-image: url(./img/sec06_pic05_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide06.lazyloaded {
+    background-image: url(./img/sec06_pic06_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide07.lazyloaded {
+    background-image: url(./img/sec06_pic07_main.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide08.lazyloaded {
+    background-image: url(./img/sec06_pic08_main.jpg?2);
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    padding-top: 40px;
+    padding-bottom: 50px;
+    background-position: right -50px bottom -100px;
+    background-size: 35%;
+  }
+  #wrapper #sec07 > .inner {
+    max-width: 90%;
+  }
+
+  /*ページ内リンク時の位置調整のため、見えない高さを入れています*/
+  #wrapper #sec07 #sec07_01::before {
+    content: "";
+    display: block;
+    height: 230px;
+    margin-top: -230px;
+  }
+  #wrapper #sec07 #sec07_02::before {
+    content: "";
+    display: block;
+    height: 100px;
+    margin-top: -100px;
+  }
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media (max-width: 480px) {
+  /*--------------------------------
+  下層ページタイトル
+  --------------------------------*/
+  #wrapper .page_ttl {
+    background-size: cover;
+  }
+
+  /*--------------------------------
+  section02
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec02 .ttl_type01 > span {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section03
+  --------------------------------*/
+  /*文字装飾*/
+  #wrapper #sec03 .ttl_type01 > span {
+    margin-left: 0;
+  }
+
+  /*--------------------------------
+  section04
+  --------------------------------*/
+  #wrapper #sec04.lazyloaded {
+    background-position: right -20px bottom -20px;
+  }
+
+  /*背景画像*/
+  #wrapper #sec04 .cont:first-child {
+    padding-bottom: 260px;
+    background-position: left bottom, center bottom 140px, right bottom;
+  }
+
+  /*画像*/
+  #wrapper #sec04 .cont:first-child .pic {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /*--------------------------------
+  section05
+  --------------------------------*/
+  /*リンクボタン*/
+  #wrapper #sec05 .cont:nth-of-type(2n) .linkbtn01.lazyloaded:first-child {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  /*--------------------------------
+  section06
+  --------------------------------*/
+  /*bxslider*/
+  #wrapper #sec06 #clinic_visual .top_slider li {
+    height: 200px;
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide01.lazyloaded {
+    background-image: url(./img/sec06_pic01_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide02.lazyloaded {
+    background-image: url(./img/sec06_pic02_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide03.lazyloaded {
+    background-image: url(./img/sec06_pic03_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide04.lazyloaded {
+    background-image: url(./img/sec06_pic04_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide05.lazyloaded {
+    background-image: url(./img/sec06_pic05_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide06.lazyloaded {
+    background-image: url(./img/sec06_pic06_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide07.lazyloaded {
+    background-image: url(./img/sec06_pic07_sp.jpg?2);
+  }
+  #wrapper #sec06 #clinic_visual .top_slider .slide08.lazyloaded {
+    background-image: url(./img/sec06_pic08_sp.jpg?2);
+  }
+
+  /*--------------------------------
+  section07
+  --------------------------------*/
+  #wrapper #sec07.lazyloaded {
+    background-position: right -20px bottom -20px;
+  }
+}

@@ -1,0 +1,231 @@
+@charset "utf-8";
+
+
+.link_wrap {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0 60px;
+    margin-bottom: 20px;
+}
+
+
+.link_wrap .btn_link {
+    width: 100vw;
+    font-size: 18px;
+}
+
+
+.link_list {
+    margin-bottom: 60px;
+}
+
+.link_list li {
+    padding-bottom: 20px;
+    border-bottom: solid 1px #ede9e8;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    position: relative;
+    margin-bottom: 30px;
+    transition: 0.5s;
+    color: #786967;
+    font-size: clamp(17px, 20 / 524 * 70vw, 20px);
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-align: left;
+    line-height: 1.1;
+}
+.link_list_imgs {
+    width: 100%;
+    display: flex;
+    gap: 0px 40px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.link_list2 a {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.link_list_imgs a {
+    width: auto;
+}
+
+.link_list a {
+    transition: 0.5s;
+    color: #786967;
+    text-decoration: underline;
+}
+.link_list a:hover {
+    opacity: 0.6;
+}
+.link_list a:visited {
+    color: #95b74a;
+}
+.link_list li::before {
+    content: "・";
+    color: #95b74a;
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1920px) {
+
+}
+@media(min-width: 1600px) {
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 1367px) {
+
+
+}
+@media(min-width: 1366px) {
+
+
+
+
+}
+
+/*================================
+
+　ここからPCのみ適用
+
+================================*/
+@media(min-width: 897px) {
+
+
+}
+
+
+/*================================
+
+　ここから1920px以下
+
+================================*/
+@media(max-width: 1919px) {
+
+}
+
+
+
+/*================================
+
+　ここから1700px以下
+
+================================*/
+@media screen and (max-width: 1700px) {
+
+
+
+}
+
+
+/*================================
+
+　ここから1440px以下
+
+================================*/
+@media screen and (max-width: 1440px) {
+}
+
+/*================================
+
+　ここから1336px以下
+
+================================*/
+@media screen and (max-width: 1336px) {
+
+
+}
+
+/*================================
+
+　ここから1200px以下
+
+================================*/
+@media screen and (max-width: 1200px) {
+    .gnav {
+        display: none;
+    }
+
+
+
+}
+
+
+
+/*================================
+
+　ここからノートPC適用
+
+================================*/
+@media screen and (max-width: 1023px) {
+
+    .lower_inner a.btn_link {
+        /* margin: 20px auto 0; */
+    }
+
+}
+/*================================
+
+　ここからTABLET・SP適用
+
+================================*/
+@media(max-width: 896px) {
+
+}
+
+/*================================
+
+　ここからSP横適用
+
+================================*/
+@media(max-width: 700px) {
+
+
+}
+
+/*================================
+
+　ここからSP適用
+
+================================*/
+@media(max-width: 480px) {
+
+    .link_list2 span {
+        display: inline-block;
+        width: 90%;
+    }
+
+    .link_list1 li {
+        display: block;
+        padding-left: 1em;
+        text-indent: -1em;
+        letter-spacing: 0;
+
+    }
+
+    .link_list li {
+        gap: 0px;
+    }
+
+}
+@media screen and (max-width: 374px) {
+
+    .link_wrap .btn_link {
+        width: 300px;
+        margin: 0 auto 30px;
+    }
+}
