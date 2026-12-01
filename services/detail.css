@@ -455,10 +455,7 @@
         max-width: none;
         width: 100%;
         margin: 0 0 20px;
-        text-align: left;
-    }
-    .point_item--2col > .lower_ttl02 .txt.text_center {
-        text-align: left !important;
+        text-align: center;
     }
     .point_item--2col > .point_item_flex {
         display: contents;
@@ -470,9 +467,6 @@
         width: 100%;
         padding-top: 0;
         order: 0;
-    }
-    .point_item--2col .point_item_txt .txt.text_center {
-        text-align: left !important;
     }
     .point_item--2col .medical_type {
         width: 100%;
