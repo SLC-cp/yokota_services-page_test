@@ -440,3 +440,53 @@
         width: 100%;
     }
 }
+
+/* ---------- 素材・治療紹介ボックス：左テキスト／右画像の2カラム ---------- */
+@media screen and (min-width: 701px) {
+    .point_item--2col {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        column-gap: 40px;
+        align-items: start;
+    }
+    .point_item--2col > .lower_ttl02 {
+        grid-column: 1;
+        grid-row: 1;
+        max-width: none;
+        width: 100%;
+        margin: 0 0 20px;
+        text-align: left;
+    }
+    .point_item--2col > .lower_ttl02 .txt.text_center {
+        text-align: left !important;
+    }
+    .point_item--2col > .point_item_flex {
+        display: contents;
+    }
+    .point_item--2col .point_item_txt {
+        grid-column: 1;
+        grid-row: 2;
+        max-width: none;
+        width: 100%;
+        padding-top: 0;
+        order: 0;
+    }
+    .point_item--2col .point_item_txt .txt.text_center {
+        text-align: left !important;
+    }
+    .point_item--2col .medical_type {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .point_item--2col .point_item_img {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        align-self: center;
+    }
+    .point_item--2col .point_item_img img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+}
