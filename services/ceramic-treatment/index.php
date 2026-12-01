@@ -89,7 +89,7 @@
                         <h3>治療に使用する<br class="pcTab-none">素材のご紹介</h3>
                     </div>
 
-                    <div class="point_item mb30">
+                    <div class="point_item point_item--2col mb30">
                         <div class="lower_ttl02">
                             <p class="txt text_center txt_color03 mb10">陶器のような美しさを持つ<br class="pcTab-none">セラミックを使用</p>
                             <h3>オールセラミック</h3>
@@ -115,7 +115,7 @@
                         </div>
                     </div>
 
-                    <div class="point_item mb30">
+                    <div class="point_item point_item--2col mb30">
                         <div class="lower_ttl02">
                             <p class="txt text_center txt_color03 mb10">人工のダイヤモンドと<br class="pcTab-none">称されるほどの硬さを誇る</p>
                             <h3>ジルコニア</h3>
@@ -141,7 +141,7 @@
                         </div>
                     </div>
 
-                    <div class="point_item mb30">
+                    <div class="point_item point_item--2col mb30">
                         <div class="lower_ttl02">
                             <p class="txt text_center txt_color03 mb10">見えない部分に配した<br class="pcTab-none">金属素材で、強度アップ</p>
                             <h3>メタルボンド</h3>
@@ -167,7 +167,7 @@
                         </div>
                     </div>
 
-                    <div class="point_item mb30">
+                    <div class="point_item point_item--2col mb30">
                         <div class="lower_ttl02">
                             <p class="txt text_center txt_color03 mb10">歯との適合性がよく、<br class="pcTab-none">身体にも優しい金属素材</p>
                             <h3>ゴールド</h3>
@@ -193,7 +193,7 @@
                         </div>
                     </div>
 
-                    <div class="point_item mb30">
+                    <div class="point_item point_item--2col mb30">
                         <div class="lower_ttl02">
                             <p class="txt text_center txt_color03 mb10">透明度の高い色調が魅力の<br class="pcTab-none">ガラスセラミック素材</p>
                             <h3>e-max</h3>
@@ -219,7 +219,7 @@
                         </div>
                     </div>
 
-                    <div class="point_item mb30">
+                    <div class="point_item point_item--2col mb30">
                         <div class="lower_ttl02">
                             <p class="txt text_center txt_color03 mb10">銀歯として広く知られる、<br class="pcTab-none">金銀パラジウム合金</p>
                             <h3>メタル</h3>

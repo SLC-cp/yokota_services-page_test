@@ -186,7 +186,7 @@
                         </div>
                     </div>
 
-                    <div class="point_item mb40">
+                    <div class="point_item point_item--2col mb40">
                         <div class="lower_ttl02 mb20">
                             <h3>歯周基本治療</h3>
                         </div>
